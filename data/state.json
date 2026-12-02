@@ -1,27 +1,16 @@
 {
- "last_run": "2026-12-01T19:08:01.502861831Z",
+ "last_run": "2026-12-02T07:22:54.413264157Z",
  "jobs": {
-  "arbeitnow:centrale-lyon-postdoctoral-researcher-position-deep-learning-for-functional-oxide-growth-video-to-spectrum-prediction-by-rheed-xrd-fusion-ecully-23799": {
-   "company": "CENTRALE LYON",
-   "title": "CENTRALE LYON - Postdoctoral Researcher Position Deep Learning for Functional-Oxide Growth Video-to-Spectrum Prediction by RHEED / XRD Fusion",
-   "location": "Ecully, Auvergne-Rhône-Alpes, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-postdoctoral-researcher-position-deep-learning-for-functional-oxide-growth-video-to-spectrum-prediction-by-rheed-xrd-fusion-ecully-23799",
-   "origin": "Arbeitnow: @",
-   "priority": "Media",
-   "score": 57,
-   "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
-  },
-  "arbeitnow:data-scientist-eindhoven-225842": {
-   "company": "Itility B.V.",
-   "title": "Data Scientist",
-   "location": "Eindhoven, Noord-Brabant, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/data-scientist-eindhoven-225842",
+  "arbeitnow:data-engineering-manager-amsterdam-435047": {
+   "company": "Metyis AG",
+   "title": "Data Engineering Manager",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/metyis-ag/data-engineering-manager-amsterdam-435047",
    "origin": "Arbeitnow: @",
    "priority": "Bassa",
-   "score": 34,
-   "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "score": 42,
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "arbeitnow:engineering-manager-serverless-containers-paris-210638": {
    "company": "Mistral AI",
@@ -32,7 +21,18 @@
    "priority": "Bassa",
    "score": 48,
    "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
+  },
+  "arbeitnow:engineering-team-lead-berlin-319534": {
+   "company": "Taktile",
+   "title": "Engineering Team Lead",
+   "location": "Berlin Office",
+   "url": "https://www.arbeitnow.com/jobs/companies/taktile/engineering-team-lead-berlin-319534",
+   "origin": "Arbeitnow: @",
+   "priority": "Bassa",
+   "score": 49,
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "arbeitnow:lead-ai-engineer-remote-berlin-326051": {
    "company": "MAIA",
@@ -43,7 +43,29 @@
    "priority": "Bassa",
    "score": 34,
    "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
+  },
+  "arbeitnow:machine-learning-engineer-amsterdam-56584": {
+   "company": "Imc",
+   "title": "Machine Learning Engineer",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/imc/machine-learning-engineer-amsterdam-56584",
+   "origin": "Arbeitnow: @",
+   "priority": "Bassa",
+   "score": 38,
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
+  },
+  "arbeitnow:machine-learning-engineer-london-318425": {
+   "company": "Coreweaveu",
+   "title": "Machine Learning Engineer",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweaveu/machine-learning-engineer-london-318425",
+   "origin": "Arbeitnow: @",
+   "priority": "Bassa",
+   "score": 32,
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "arbeitnow:senior-machine-learning-engineer-robotics-swarming-all-genders-munich-bavaria-99686": {
    "company": "Skdse",
@@ -54,7 +76,29 @@
    "priority": "Media",
    "score": 65,
    "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
+  },
+  "arbeitnow:team-lead-technical-support-product-berlin-417298": {
+   "company": "Doctolib",
+   "title": "Team Lead Technical Support - Product (x/f/m)",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/doctolib/team-lead-technical-support-product-berlin-417298",
+   "origin": "Arbeitnow: @",
+   "priority": "Bassa",
+   "score": 35,
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
+  },
+  "arbeitnow:tech-lead-amsterdam-259356": {
+   "company": "Suitsupply",
+   "title": "Tech Lead",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/tech-lead-amsterdam-259356",
+   "origin": "Arbeitnow: @",
+   "priority": "Bassa",
+   "score": 35,
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "arbeitnow:tech-lead-java-h-f-nantes-342784": {
    "company": "SFEIR",
@@ -65,18 +109,7 @@
    "priority": "Bassa",
    "score": 39,
    "first_seen": "2026-12-01T07:23:00.677282062Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
-  },
-  "arbeitnow:technical-lead-head-of-engineering-london-290716": {
-   "company": "GP Triage",
-   "title": "Technical Lead / Head of Engineering",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gp-triage/technical-lead-head-of-engineering-london-290716",
-   "origin": "Arbeitnow: @",
-   "priority": "Media",
-   "score": 55,
-   "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:2b6f4ed5-daee-4c4e-aa8f-1a441b600c45": {
    "company": "ICEYE",
@@ -87,7 +120,7 @@
    "priority": "Media",
    "score": 73,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:2ef68fcc-6ce8-476e-8c94-6e7b099842e9": {
    "company": "ICEYE",
@@ -98,7 +131,7 @@
    "priority": "Bassa",
    "score": 49,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:3662acb4-316e-4b9b-aa2d-71ba9f84a85d": {
    "company": "ICEYE",
@@ -109,7 +142,7 @@
    "priority": "Alta",
    "score": 81,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:4470b416-a308-41a3-a967-293389b62beb": {
    "company": "ICEYE",
@@ -120,7 +153,7 @@
    "priority": "Media",
    "score": 55,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:471cf438-9c29-4167-9c18-be4cc5f4e115": {
    "company": "ICEYE",
@@ -131,7 +164,7 @@
    "priority": "Media",
    "score": 73,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:5613d6f6-24be-4ebf-9b0e-a2284fd21650": {
    "company": "ICEYE",
@@ -142,7 +175,7 @@
    "priority": "Media",
    "score": 65,
    "first_seen": "2026-11-24T18:47:34.14174873Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:7270373f-9e9c-4608-b492-39afa380fb48": {
    "company": "ICEYE",
@@ -153,7 +186,7 @@
    "priority": "Media",
    "score": 52,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:89154c8e-6501-4012-b71b-8c6711588ffb": {
    "company": "ICEYE",
@@ -164,7 +197,7 @@
    "priority": "Media",
    "score": 61,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:b6afce4f-317c-4154-82c6-dcd5fa9895ae": {
    "company": "ICEYE",
@@ -175,7 +208,7 @@
    "priority": "Bassa",
    "score": 49,
    "first_seen": "2026-11-26T19:06:12.167691204Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:bcb9940b-58cd-4c23-8671-7b67f011d07d": {
    "company": "ICEYE",
@@ -186,7 +219,7 @@
    "priority": "Media",
    "score": 73,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:de792d17-acf3-4c8a-bf3f-f582ad84ea0a": {
    "company": "ICEYE",
@@ -197,7 +230,7 @@
    "priority": "Media",
    "score": 73,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:dfa0bbaf-5c61-4127-a2e8-e55d06769a1d": {
    "company": "ICEYE",
@@ -208,7 +241,7 @@
    "priority": "Media",
    "score": 62,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:iceye:f1923306-9ffa-4b2f-bee3-c7472c711167": {
    "company": "ICEYE",
@@ -219,7 +252,7 @@
    "priority": "Bassa",
    "score": 49,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:000a7973-cec6-401c-818a-06781f1f6644": {
    "company": "Wayve",
@@ -230,7 +263,7 @@
    "priority": "Bassa",
    "score": 37,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:192550ad-e0f6-42d1-a704-414671527a05": {
    "company": "Wayve",
@@ -241,7 +274,7 @@
    "priority": "Bassa",
    "score": 43,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:34758430-ea52-4ebd-a850-0ea518a41385": {
    "company": "Wayve",
@@ -252,7 +285,7 @@
    "priority": "Media",
    "score": 56,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:438bc870-6abc-42a2-be78-1bc746a56a90": {
    "company": "Wayve",
@@ -263,7 +296,7 @@
    "priority": "Media",
    "score": 55,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:5d3baafc-4af6-47db-91a0-ee5cb2cf3e04": {
    "company": "Wayve",
@@ -274,7 +307,7 @@
    "priority": "Bassa",
    "score": 30,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:6ac4d9d0-f0e2-47a1-b0ef-712c9bde1d4d": {
    "company": "Wayve",
@@ -285,7 +318,7 @@
    "priority": "Media",
    "score": 50,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:82f389e1-b856-4157-ab24-f83f467329e5": {
    "company": "Wayve",
@@ -296,7 +329,7 @@
    "priority": "Bassa",
    "score": 37,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:929b2cb4-a3da-4038-ab3c-62cf6f220adb": {
    "company": "Wayve",
@@ -307,7 +340,7 @@
    "priority": "Bassa",
    "score": 42,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:9e02479e-88c0-4e01-bb43-993d9ad5d5c7": {
    "company": "Wayve",
@@ -318,7 +351,7 @@
    "priority": "Bassa",
    "score": 49,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:a4bd512b-36de-4a28-96b4-80e6b056ee4b": {
    "company": "Wayve",
@@ -329,7 +362,7 @@
    "priority": "Media",
    "score": 56,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:b52585d5-ed8a-4ec8-90f5-2cd06b766e73": {
    "company": "Wayve",
@@ -340,7 +373,7 @@
    "priority": "Bassa",
    "score": 45,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:bdf6686e-52e9-45b6-9cf3-3de9645a9b04": {
    "company": "Wayve",
@@ -351,7 +384,7 @@
    "priority": "Media",
    "score": 52,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:c65879b5-065c-4c29-87ae-3b74f4be2f98": {
    "company": "Wayve",
@@ -362,7 +395,7 @@
    "priority": "Media",
    "score": 57,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:c8056c08-472a-4d64-8d69-a6520083bf80": {
    "company": "Wayve",
@@ -373,7 +406,7 @@
    "priority": "Bassa",
    "score": 32,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:e43c1c44-787e-471b-89fb-ff986c3ab588": {
    "company": "Wayve",
@@ -384,7 +417,7 @@
    "priority": "Media",
    "score": 67,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:e457992b-17a7-44eb-8e08-0482a5632386": {
    "company": "Wayve",
@@ -395,7 +428,7 @@
    "priority": "Bassa",
    "score": 45,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:e781b706-4494-472d-8831-74140ad1a10e": {
    "company": "Wayve",
@@ -406,7 +439,7 @@
    "priority": "Media",
    "score": 68,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "ashby:wayve:eef6a32a-f223-4072-8db0-6bf1ca03f3c7": {
    "company": "Wayve",
@@ -417,7 +450,7 @@
    "priority": "Bassa",
    "score": 37,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "bamboohr:astroscale:689": {
    "company": "Astroscale",
@@ -428,7 +461,7 @@
    "priority": "Bassa",
    "score": 43,
    "first_seen": "2026-11-23T12:53:36.284312151Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "bamboohr:clearspace:81": {
    "company": "ClearSpace",
@@ -439,7 +472,7 @@
    "priority": "Bassa",
    "score": 30,
    "first_seen": "2026-11-23T12:53:36.284312151Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "greenhouse:helsing:5028718101": {
    "company": "Helsing",
@@ -450,7 +483,7 @@
    "priority": "Media",
    "score": 57,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "greenhouse:planetlabs:8221607": {
    "company": "Planet",
@@ -461,7 +494,7 @@
    "priority": "Bassa",
    "score": 49,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "greenhouse:planetlabs:8226128": {
    "company": "Planet",
@@ -472,7 +505,7 @@
    "priority": "Bassa",
    "score": 39,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "greenhouse:planetlabs:8306456": {
    "company": "Planet",
@@ -483,18 +516,18 @@
    "priority": "Media",
    "score": 59,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
-  "greenhouse:planetlabs:8318600": {
+  "greenhouse:planetlabs:8324236": {
    "company": "Planet",
    "title": "Senior Director of Engineering - Civil Government and Commercial",
-   "location": "Berlin, Germany / Ljubljana, Slovenia / Haarlem, Netherlands",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8318600",
+   "location": "Ljubljana, Slovenia / Haarlem, Netherlands / Berlin, Germany",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8324236",
    "origin": "Planet · Greenhouse",
    "priority": "Media",
    "score": 51,
-   "first_seen": "2026-12-01T07:23:00.677282062Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "greenhouse:planetlabs:8396499": {
    "company": "Planet",
@@ -505,18 +538,18 @@
    "priority": "Bassa",
    "score": 45,
    "first_seen": "2026-11-24T18:47:34.14174873Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
-  "greenhouse:planetlabs:8433106": {
+  "greenhouse:planetlabs:8431729": {
    "company": "Planet",
    "title": "Data Scientist, Product",
-   "location": "Graz, Austria / Haarlem, Netherlands / Ljubljana, Slovenia",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8433106",
+   "location": "Haarlem, Netherlands / Ljubljana, Slovenia / Graz, Austria",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8431729",
    "origin": "Planet · Greenhouse",
    "priority": "Media",
    "score": 50,
-   "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:0426c415-dad1-4a04-bead-94871f112334": {
    "company": "Jobgether",
@@ -527,7 +560,7 @@
    "priority": "Bassa",
    "score": 47,
    "first_seen": "2026-11-25T19:05:49.971595568Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:076bcfae-d0ba-4b59-b7d4-3523fc5a00a7": {
    "company": "Jobgether",
@@ -538,7 +571,7 @@
    "priority": "Bassa",
    "score": 48,
    "first_seen": "2026-11-27T07:14:14.663275694Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:09504694-cb9a-4c44-bd6f-8153206320ef": {
    "company": "Jobgether",
@@ -549,7 +582,7 @@
    "priority": "Media",
    "score": 51,
    "first_seen": "2026-11-25T19:05:49.971595568Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:1428ad2b-e95c-4777-8378-8005141e3483": {
    "company": "Jobgether",
@@ -560,7 +593,7 @@
    "priority": "Bassa",
    "score": 33,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:147d3f58-4d42-4279-b521-12e52f4f68d3": {
    "company": "Jobgether",
@@ -571,7 +604,7 @@
    "priority": "Media",
    "score": 55,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:14e6b28e-d2e6-40a9-ad88-7c923bcc3abb": {
    "company": "Jobgether",
@@ -582,7 +615,7 @@
    "priority": "Media",
    "score": 73,
    "first_seen": "2026-12-01T07:23:00.677282062Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:1764f255-9d8d-44c6-bcf5-1d666a18d2ca": {
    "company": "Jobgether",
@@ -593,7 +626,7 @@
    "priority": "Media",
    "score": 68,
    "first_seen": "2026-11-26T19:06:12.167691204Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:183023e1-760d-4bcd-a49e-b501078e61d8": {
    "company": "Jobgether",
@@ -604,18 +637,7 @@
    "priority": "Media",
    "score": 56,
    "first_seen": "2026-11-26T07:14:20.300731256Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
-  },
-  "lever:jobgether:1a7fedb0-00cb-4157-bb8e-93646a8300ea": {
-   "company": "Jobgether",
-   "title": "Senior Project Manager",
-   "location": "Romania / France / Ireland / Germany / Portugal / Spain / Switzerland / Italy / UK / Netherlands",
-   "url": "https://jobs.lever.co/jobgether/1a7fedb0-00cb-4157-bb8e-93646a8300ea",
-   "origin": "Jobgether · Lever",
-   "priority": "Bassa",
-   "score": 37,
-   "first_seen": "2026-11-24T18:47:34.14174873Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:1ab7d239-5e2a-4dc0-8ad0-c5bf431303e8": {
    "company": "Jobgether",
@@ -626,7 +648,7 @@
    "priority": "Bassa",
    "score": 46,
    "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:1b3f4152-df24-4146-a1fb-bcc9ce2c1c7c": {
    "company": "Jobgether",
@@ -637,7 +659,18 @@
    "priority": "Media",
    "score": 71,
    "first_seen": "2026-11-25T19:05:49.971595568Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
+  },
+  "lever:jobgether:1d843ad1-e6d3-497a-8696-107ee0f5d40c": {
+   "company": "Jobgether",
+   "title": "Senior Project Manager",
+   "location": "France / Switzerland / Spain",
+   "url": "https://jobs.lever.co/jobgether/1d843ad1-e6d3-497a-8696-107ee0f5d40c",
+   "origin": "Jobgether · Lever",
+   "priority": "Bassa",
+   "score": 37,
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:1f1d710f-a2b1-4f8e-a997-bfab528dd22e": {
    "company": "Jobgether",
@@ -648,18 +681,7 @@
    "priority": "Bassa",
    "score": 49,
    "first_seen": "2026-11-27T19:05:45.787085515Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
-  },
-  "lever:jobgether:21b858fa-ad0e-4574-a2a1-1fa68158b510": {
-   "company": "Jobgether",
-   "title": "AI Solution Architect",
-   "location": "Argentina",
-   "url": "https://jobs.lever.co/jobgether/21b858fa-ad0e-4574-a2a1-1fa68158b510",
-   "origin": "Jobgether · Lever",
-   "priority": "Bassa",
-   "score": 30,
-   "first_seen": "2026-11-25T07:14:37.897793165Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:2269f9ba-a397-4416-9074-ffb8b6463709": {
    "company": "Jobgether",
@@ -670,7 +692,7 @@
    "priority": "Bassa",
    "score": 37,
    "first_seen": "2026-11-26T19:06:12.167691204Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:2386ecd0-a540-4ae4-85fe-9d3704ae4a2f": {
    "company": "Jobgether",
@@ -681,18 +703,7 @@
    "priority": "Bassa",
    "score": 47,
    "first_seen": "2026-11-25T19:05:49.971595568Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
-  },
-  "lever:jobgether:25c11f2e-10b6-46fe-9c54-90a705c7ce43": {
-   "company": "Jobgether",
-   "title": "Principal Software Development Engineer in Test (AI-Driven Quality Engineering)",
-   "location": "Portugal / Romania / Belgium / Netherlands / Switzerland / UK / Ireland / Spain / Germany / Italy / France",
-   "url": "https://jobs.lever.co/jobgether/25c11f2e-10b6-46fe-9c54-90a705c7ce43",
-   "origin": "Jobgether · Lever",
-   "priority": "Bassa",
-   "score": 36,
-   "first_seen": "2026-11-26T07:14:20.300731256Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:30efe880-0fd1-49b9-8181-5ac2c4b44185": {
    "company": "Jobgether",
@@ -703,7 +714,18 @@
    "priority": "Bassa",
    "score": 46,
    "first_seen": "2026-11-27T19:05:45.787085515Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
+  },
+  "lever:jobgether:3dfb6020-ac9d-4a6d-946f-334955b1c1fe": {
+   "company": "Jobgether",
+   "title": "Principal Software Development Engineer in Test (AI-Driven Quality Engineering)",
+   "location": "Romania / Netherlands / Switzerland / UK / Ireland / Spain / Germany / Italy / France",
+   "url": "https://jobs.lever.co/jobgether/3dfb6020-ac9d-4a6d-946f-334955b1c1fe",
+   "origin": "Jobgether · Lever",
+   "priority": "Bassa",
+   "score": 36,
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:42d18a30-7f04-4ba0-958a-6254afd330ea": {
    "company": "Jobgether",
@@ -714,7 +736,7 @@
    "priority": "Bassa",
    "score": 47,
    "first_seen": "2026-11-25T19:05:49.971595568Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:43a237c2-378c-46c8-ae92-d833341db792": {
    "company": "Jobgether",
@@ -725,7 +747,7 @@
    "priority": "Bassa",
    "score": 37,
    "first_seen": "2026-11-30T07:17:50.021184646Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:464ef6ee-c9b6-4b83-ae4f-7df7861f8ad2": {
    "company": "Jobgether",
@@ -736,7 +758,7 @@
    "priority": "Bassa",
    "score": 46,
    "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:48771e61-2c45-43e8-ac83-f18ec06dd153": {
    "company": "Jobgether",
@@ -747,7 +769,7 @@
    "priority": "Bassa",
    "score": 43,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:4daf458d-7395-4781-8b02-50b5e5fd34c9": {
    "company": "Jobgether",
@@ -758,7 +780,7 @@
    "priority": "Bassa",
    "score": 32,
    "first_seen": "2026-11-26T07:14:20.300731256Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:5107c0ec-75cc-4fb2-9f92-a274dfd0e8cc": {
    "company": "Jobgether",
@@ -769,7 +791,7 @@
    "priority": "Bassa",
    "score": 30,
    "first_seen": "2026-11-26T19:06:12.167691204Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:52fa1e95-3f3c-42a9-a669-dd45bc7708b2": {
    "company": "Jobgether",
@@ -780,7 +802,7 @@
    "priority": "Bassa",
    "score": 30,
    "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:5670ec9b-541d-4a59-b42b-48e24fe3638c": {
    "company": "Jobgether",
@@ -791,7 +813,7 @@
    "priority": "Media",
    "score": 51,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:65328240-ba24-49a3-b8a8-fe3fb2e0a9aa": {
    "company": "Jobgether",
@@ -802,7 +824,7 @@
    "priority": "Bassa",
    "score": 39,
    "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:6631ceec-b238-49bb-8be1-76456539e8f4": {
    "company": "Jobgether",
@@ -813,7 +835,7 @@
    "priority": "Bassa",
    "score": 39,
    "first_seen": "2026-11-25T19:05:49.971595568Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:6ebff4e5-14ce-4b0b-b25f-c67299ee8f72": {
    "company": "Jobgether",
@@ -824,7 +846,7 @@
    "priority": "Bassa",
    "score": 49,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:6fd64f4d-86db-4c87-b6ca-1d0f3276ce49": {
    "company": "Jobgether",
@@ -835,7 +857,7 @@
    "priority": "Bassa",
    "score": 46,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:7379cd8f-e3c0-4641-9929-be3c3d9681b1": {
    "company": "Jobgether",
@@ -846,7 +868,7 @@
    "priority": "Bassa",
    "score": 35,
    "first_seen": "2026-12-01T07:23:00.677282062Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:7486896c-1ed3-4c38-a1eb-99b5cf662bd9": {
    "company": "Jobgether",
@@ -857,7 +879,7 @@
    "priority": "Bassa",
    "score": 37,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:74a0b214-f940-405e-8433-5cb77d343bab": {
    "company": "Jobgether",
@@ -868,7 +890,18 @@
    "priority": "Bassa",
    "score": 33,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
+  },
+  "lever:jobgether:78f3e42f-e595-4fd5-b1db-2a117a94abea": {
+   "company": "Jobgether",
+   "title": "Tech Lead – Full Stack - Transport - Nantes",
+   "location": "France",
+   "url": "https://jobs.lever.co/jobgether/78f3e42f-e595-4fd5-b1db-2a117a94abea",
+   "origin": "Jobgether · Lever",
+   "priority": "Bassa",
+   "score": 43,
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:7916b7a6-7da0-4f45-bba6-dff1d67922e3": {
    "company": "Jobgether",
@@ -879,7 +912,7 @@
    "priority": "Bassa",
    "score": 35,
    "first_seen": "2026-11-26T19:06:12.167691204Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:7fc3f08c-9772-45d2-a356-92f0b8c7112a": {
    "company": "Jobgether",
@@ -890,7 +923,7 @@
    "priority": "Bassa",
    "score": 39,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:8aa3363f-5557-4d3a-b2e9-2f6f348503f8": {
    "company": "Jobgether",
@@ -901,7 +934,7 @@
    "priority": "Media",
    "score": 57,
    "first_seen": "2026-11-30T07:17:50.021184646Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:8d47bfd3-1c6b-4a6e-bf54-75f75c11911f": {
    "company": "Jobgether",
@@ -912,7 +945,7 @@
    "priority": "Bassa",
    "score": 43,
    "first_seen": "2026-11-25T19:05:49.971595568Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:8eb99804-c0d2-4c76-8fde-d0669192a1b7": {
    "company": "Jobgether",
@@ -923,7 +956,18 @@
    "priority": "Bassa",
    "score": 32,
    "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
+  },
+  "lever:jobgether:8ef78cfe-583a-4fae-befc-c754b9b812b7": {
+   "company": "Jobgether",
+   "title": "Head of Data Warehouse (gn)",
+   "location": "Germany",
+   "url": "https://jobs.lever.co/jobgether/8ef78cfe-583a-4fae-befc-c754b9b812b7",
+   "origin": "Jobgether · Lever",
+   "priority": "Bassa",
+   "score": 39,
+   "first_seen": "2026-12-02T07:22:54.413264157Z",
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:9990af7e-a826-45a6-aa37-a54441e83fe7": {
    "company": "Jobgether",
@@ -934,7 +978,7 @@
    "priority": "Media",
    "score": 51,
    "first_seen": "2026-11-26T07:14:20.300731256Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:9b0d83cb-b8fc-46ee-b11a-930c7611feb6": {
    "company": "Jobgether",
@@ -945,7 +989,7 @@
    "priority": "Media",
    "score": 50,
    "first_seen": "2026-11-26T07:14:20.300731256Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:ae66d2b0-a01a-4c4d-b2d3-052614f501bd": {
    "company": "Jobgether",
@@ -956,7 +1000,7 @@
    "priority": "Bassa",
    "score": 33,
    "first_seen": "2026-11-26T19:06:12.167691204Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:b01aa2c5-6cf5-4b91-a406-62f6fd04cd9c": {
    "company": "Jobgether",
@@ -967,7 +1011,7 @@
    "priority": "Bassa",
    "score": 41,
    "first_seen": "2026-11-30T07:17:50.021184646Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:bd8c6491-ea38-412a-b309-6801b1b25e3e": {
    "company": "Jobgether",
@@ -978,7 +1022,7 @@
    "priority": "Bassa",
    "score": 34,
    "first_seen": "2026-11-25T19:05:49.971595568Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:c583f41d-7b1d-4a2e-8073-0b1471815a8b": {
    "company": "Jobgether",
@@ -989,7 +1033,7 @@
    "priority": "Bassa",
    "score": 35,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:c81e9b0a-ec2a-4934-a5f3-15d56f3a7f5b": {
    "company": "Jobgether",
@@ -1000,7 +1044,7 @@
    "priority": "Bassa",
    "score": 47,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:d5b7d06c-57c5-4f1b-94ec-290a5c5ed0b6": {
    "company": "Jobgether",
@@ -1011,7 +1055,7 @@
    "priority": "Bassa",
    "score": 35,
    "first_seen": "2026-11-26T07:14:20.300731256Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:dae97294-a2ea-483a-ba85-43287a7195fd": {
    "company": "Jobgether",
@@ -1022,7 +1066,7 @@
    "priority": "Bassa",
    "score": 42,
    "first_seen": "2026-12-01T07:23:00.677282062Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:e157dd36-aec8-461d-8525-227e230c38ac": {
    "company": "Jobgether",
@@ -1033,7 +1077,7 @@
    "priority": "Bassa",
    "score": 40,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:e73979c2-586f-42e6-a55c-a5bfda43ec05": {
    "company": "Jobgether",
@@ -1044,7 +1088,7 @@
    "priority": "Media",
    "score": 54,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:e7d21bae-6600-4af9-a50e-ca9baa2c507b": {
    "company": "Jobgether",
@@ -1055,7 +1099,7 @@
    "priority": "Bassa",
    "score": 39,
    "first_seen": "2026-11-27T19:05:45.787085515Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:eb037f1e-ca50-47e2-90d8-d06a3991de08": {
    "company": "Jobgether",
@@ -1066,7 +1110,7 @@
    "priority": "Bassa",
    "score": 33,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:f1090a82-63ad-4ffa-b262-2114672801a3": {
    "company": "Jobgether",
@@ -1077,7 +1121,7 @@
    "priority": "Bassa",
    "score": 31,
    "first_seen": "2026-11-30T19:06:21.839419423Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:f3e9b1f4-d23f-45c6-8fcc-0ac1f617cd1c": {
    "company": "Jobgether",
@@ -1088,7 +1132,7 @@
    "priority": "Bassa",
    "score": 39,
    "first_seen": "2026-11-27T19:05:45.787085515Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:f5a0241f-e3f5-41c5-a2d2-853ec0543c58": {
    "company": "Jobgether",
@@ -1099,7 +1143,7 @@
    "priority": "Media",
    "score": 57,
    "first_seen": "2026-11-25T19:05:49.971595568Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:jobgether:f7dc43fb-4f26-453c-a878-8aa814608915": {
    "company": "Jobgether",
@@ -1110,7 +1154,7 @@
    "priority": "Media",
    "score": 54,
    "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:loftorbital:9182f41f-2d8c-48ff-b914-49a408426e9e": {
    "company": "Loft Orbital",
@@ -1121,7 +1165,7 @@
    "priority": "Media",
    "score": 64,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:loftorbital:e2428032-ee1a-4e34-a331-914aea52a93f": {
    "company": "Loft Orbital",
@@ -1132,7 +1176,7 @@
    "priority": "Media",
    "score": 64,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:loftorbital:f5f9edbc-3e8c-4eb3-b757-25cfcbf8e7fa": {
    "company": "Loft Orbital",
@@ -1143,7 +1187,7 @@
    "priority": "Bassa",
    "score": 44,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:safran-ai:04678422-8092-44ca-ab22-fa82bc09946c": {
    "company": "Safran.AI",
@@ -1154,7 +1198,7 @@
    "priority": "Media",
    "score": 57,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:safran-ai:3eedd99a-7f79-4bff-8b8c-46b195ead6c3": {
    "company": "Safran.AI",
@@ -1165,7 +1209,7 @@
    "priority": "Bassa",
    "score": 37,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:safran-ai:5875c7a8-54f8-4e6f-bc6e-1e3a5a3e8ae8": {
    "company": "Safran.AI",
@@ -1176,7 +1220,7 @@
    "priority": "Media",
    "score": 68,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:safran-ai:9304b7d7-69c2-4e54-80cf-8cdd47fdb007": {
    "company": "Safran.AI",
@@ -1187,7 +1231,7 @@
    "priority": "Bassa",
    "score": 42,
    "first_seen": "2026-11-24T18:47:34.14174873Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "lever:safran-ai:f272d7d4-d63f-4d13-947f-b572fd974d80": {
    "company": "Safran.AI",
@@ -1198,7 +1242,7 @@
    "priority": "Media",
    "score": 68,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "personio:liveeo-gmbh:2864893": {
    "company": "LiveEO",
@@ -1209,7 +1253,7 @@
    "priority": "Media",
    "score": 64,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "personio:liveeo-gmbh:2873911": {
    "company": "LiveEO",
@@ -1220,7 +1264,7 @@
    "priority": "Media",
    "score": 58,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "recruitee:hydrosat:2701208": {
    "company": "Hydrosat",
@@ -1231,7 +1275,7 @@
    "priority": "Bassa",
    "score": 42,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "recruitee:hydrosat:2823161": {
    "company": "Hydrosat",
@@ -1242,7 +1286,7 @@
    "priority": "Media",
    "score": 67,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "successfactors:https://careers.eutelsat.com:https://careers.eutelsat.com/job/London-Data-Engineering-Manager-E18RU/1378948957/?feedId=null\u0026utm_source=J2WRSS\u0026utm_medium=rss\u0026utm_campaign=J2W_RSS": {
    "company": "Eutelsat OneWeb",
@@ -1253,7 +1297,7 @@
    "priority": "Media",
    "score": 65,
    "first_seen": "2026-12-01T19:08:01.502861831Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "successfactors:https://careers.qinetiq.com:https://careers.qinetiq.com/job/Manchester-Naimuri-Senior-Data-Scientist-Engl/1280625801/?feedId=null\u0026utm_source=J2WRSS\u0026utm_medium=rss\u0026utm_campaign=J2W_RSS": {
    "company": "QinetiQ",
@@ -1264,7 +1308,7 @@
    "priority": "Bassa",
    "score": 36,
    "first_seen": "2026-11-23T12:53:36.284312151Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "successfactors:https://careers.qinetiq.com:https://careers.qinetiq.com/job/Manchester-Naimuri-Technical-Lead-Defence-Engl/1452198533/?feedId=null\u0026utm_source=J2WRSS\u0026utm_medium=rss\u0026utm_campaign=J2W_RSS": {
    "company": "QinetiQ",
@@ -1275,7 +1319,7 @@
    "priority": "Bassa",
    "score": 49,
    "first_seen": "2026-11-23T12:53:36.284312151Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "successfactors:https://careers.qinetiq.com:https://careers.qinetiq.com/job/Manchester-Technical-Lead-Engl/1266596701/?feedId=null\u0026utm_source=J2WRSS\u0026utm_medium=rss\u0026utm_campaign=J2W_RSS": {
    "company": "QinetiQ",
@@ -1286,7 +1330,7 @@
    "priority": "Bassa",
    "score": 38,
    "first_seen": "2026-11-23T12:53:36.284312151Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "successfactors:https://jobs.esa.int:https://jobs.esa.int/job/Frascati-ERS-EODownstream-Ground-System-Engineer/1458807533/?feedId=null\u0026utm_source=J2WRSS\u0026utm_medium=rss\u0026utm_campaign=J2W_RSS": {
    "company": "ESA",
@@ -1297,7 +1341,7 @@
    "priority": "Media",
    "score": 73,
    "first_seen": "2026-12-01T07:23:00.677282062Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "successfactors:https://jobs.esa.int:https://jobs.esa.int/job/Noordwijk-Earth-Observation-Campaign-Scientist/1458757833/?feedId=null\u0026utm_source=J2WRSS\u0026utm_medium=rss\u0026utm_campaign=J2W_RSS": {
    "company": "ESA",
@@ -1308,7 +1352,7 @@
    "priority": "Alta",
    "score": 78,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "successfactors:https://jobs.esa.int:https://jobs.esa.int/job/Noordwijk-FORUM-Project-Manager/1458816433/?feedId=null\u0026utm_source=J2WRSS\u0026utm_medium=rss\u0026utm_campaign=J2W_RSS": {
    "company": "ESA",
@@ -1319,7 +1363,7 @@
    "priority": "Media",
    "score": 54,
    "first_seen": "2026-12-01T07:23:00.677282062Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "teamtailor:https://careers.open-cosmos.com:133cc451-e336-47f7-9aae-7c455e414442": {
    "company": "Open Cosmos",
@@ -1330,7 +1374,7 @@
    "priority": "Media",
    "score": 71,
    "first_seen": "2026-11-23T12:13:49.266005784Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "teamtailor:https://careers.open-cosmos.com:c3d4fbc9-a42e-46d9-ae16-4c26ca92ac7c": {
    "company": "Open Cosmos",
@@ -1341,7 +1385,7 @@
    "priority": "Bassa",
    "score": 44,
    "first_seen": "2026-11-29T19:05:50.985818327Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "teamtailor:https://leafspace.teamtailor.com:6c7171f2-17fa-4afe-acfb-6ee68e52a29b": {
    "company": "Leaf Space",
@@ -1352,7 +1396,7 @@
    "priority": "Media",
    "score": 70,
    "first_seen": "2026-11-23T12:53:36.284312151Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "workday:ag:/job/Barcelona/Geospatial-Commercial---Bid-Manager_JR10350385": {
    "company": "Airbus",
@@ -1363,7 +1407,7 @@
    "priority": "Bassa",
    "score": 34,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "workday:ag:/job/Getafe-Area/Earth-Observation-Satellite-System-Engineer_JR10423783": {
    "company": "Airbus",
@@ -1374,7 +1418,7 @@
    "priority": "Media",
    "score": 60,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "workday:ag:/job/Getafe-Area/Synthetic-Aperture-Radar--SAR--Performance-Engineer_JR10448575-1": {
    "company": "Airbus",
@@ -1385,7 +1429,7 @@
    "priority": "Media",
    "score": 62,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "workday:ag:/job/Paris-Area/Thse-CIFRE---Rduction-de-dimension-non-linaire-et-Machine-Learning-pour-la-simulation-numrique--H-F-_JR10459513-1": {
    "company": "Airbus",
@@ -1396,7 +1440,7 @@
    "priority": "Bassa",
    "score": 36,
    "first_seen": "2026-11-26T19:06:12.167691204Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "workday:ag:/job/Portsmouth/Systems-Engineer_JR10433681": {
    "company": "Airbus",
@@ -1407,7 +1451,7 @@
    "priority": "Bassa",
    "score": 42,
    "first_seen": "2026-11-25T19:05:49.971595568Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "workday:ag:/job/Ulm-Area/Senior-Artificial-Intelligence-Machine-Learning-Engineer--d-f-m-_JR10443053-1": {
    "company": "Airbus",
@@ -1418,7 +1462,7 @@
    "priority": "Bassa",
    "score": 33,
    "first_seen": "2026-11-24T18:47:34.14174873Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "workday:globalhr:/job/Gloucester-South-Gloucestershire/Principal-Data-Scientist---Machine-Learning-Researcher_01804570": {
    "company": "RTX",
@@ -1429,7 +1473,7 @@
    "priority": "Bassa",
    "score": 32,
    "first_seen": "2026-11-23T12:53:36.284312151Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "workday:thales:/job/Elancourt/Ingnieur-Docteur-en-traitement-du-signal-RADAR-SAR-H-F_R0324957-1": {
    "company": "Thales",
@@ -1440,7 +1484,7 @@
    "priority": "Bassa",
    "score": 37,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "workday:thales:/job/Roma/Artificial-Intelligence-Space-Engineer_R0210027": {
    "company": "Thales",
@@ -1451,7 +1495,7 @@
    "priority": "Bassa",
    "score": 38,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "workday:thales:/job/Toulouse/Digital-Ground-Architect-for-Earth-Observation_R0322925-1": {
    "company": "Thales",
@@ -1462,7 +1506,7 @@
    "priority": "Bassa",
    "score": 45,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   },
   "workday:thales:/job/Vlizy-Villacoublay/Tech-Lead-IA-F-H_R0344884-1": {
    "company": "Thales",
@@ -1473,7 +1517,7 @@
    "priority": "Bassa",
    "score": 32,
    "first_seen": "2026-11-23T11:28:37.376858881Z",
-   "last_seen": "2026-12-01T19:08:01.502861831Z"
+   "last_seen": "2026-12-02T07:22:54.413264157Z"
   }
  }
 }
