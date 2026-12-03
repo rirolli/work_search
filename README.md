@@ -15,12 +15,13 @@ I file vengono committati nel repository e allegati all'esecuzione come artefatt
 ## Risultati
 
 <!-- RISULTATI:INIZIO -->
-_Aggiornato il 02/12/2026 20:08 (ora di Roma) · 144 offerte in linea con il profilo su 12514 scaricate · **2 alta**, 52 media, 90 bassa · **23 nuove**_
+_Aggiornato il 03/12/2026 08:22 (ora di Roma) · 145 offerte in linea con il profilo su 11718 scaricate · **3 alta**, 53 media, 89 bassa · **36 nuove**_
 
 Filtri e ordinamento: [`docs/index.html`](docs/index.html) · Excel: [`docs/offerte.xlsx`](docs/offerte.xlsx)
 
 | Priorità | Score | | Azienda | Ruolo | Sede | Pubblicata |
 |---|---:|---|---|---|---|---|
+| Alta | 84 | 🆕 | Agilerobotsse | [Senior Machine Learning Engineer (m/f/d) Computer Vision for Robotics](https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-machine-learning-engineer-computer-vision-for-robotics-munich-bavaria-408475) | Munich, Bavaria | 2026-12-03 |
 | Alta | 81 |  | ICEYE | [Senior Software Engineer - SAR Processing Platform](https://jobs.ashbyhq.com/iceye/3662acb4-316e-4b9b-aa2d-71ba9f84a85d) | Espoo | 2026-11-13 |
 | Alta | 78 |  | ESA | [Earth Observation Campaign Scientist](https://jobs.esa.int/job/Noordwijk-Earth-Observation-Campaign-Scientist/1458757833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS) | Noordwijk, NL | 2026-11-19 |
 | Media | 74 | 🆕 | Scandit | [Senior Backend Engineer (Python) - Computer Vision Platform](https://www.scandit.com/careers/job-description/?gh_jid=8437325) | Germany / Zurich / Tampere / Italy / UK | 2026-12-02 |
@@ -38,23 +39,23 @@ Filtri e ordinamento: [`docs/index.html`](docs/index.html) · Excel: [`docs/offe
 | Media | 68 |  | Safran.AI | [Senior Deep Learning Scientist - IMINT (H/F)](https://jobs.lever.co/safran-ai/5875c7a8-54f8-4e6f-bc6e-1e3a5a3e8ae8) | Paris | 2026-09-14 |
 | Media | 67 |  | Hydrosat | [Engineering Manager, Applied Analytics](https://careers.hydrosat.com/o/engineering-manager-applied-analytics) | Remote job | 2026-11-11 |
 | Media | 67 |  | Wayve | [Senior Machine Learning Engineer, ADAS](https://jobs.ashbyhq.com/wayve/e43c1c44-787e-471b-89fb-ff986c3ab588) | London, United Kingdom | 2026-10-16 |
-| Media | 66 |  | Jobgether | [Senior Machine Learning Engineer, FeedForward 3D/4D Reconstruction](https://jobs.lever.co/jobgether/1b3f4152-df24-4146-a1fb-bcc9ce2c1c7c) | Switzerland / Netherlands / France / Spain | 2026-11-25 |
 | Media | 65 |  | Eutelsat OneWeb | [Data Engineering Manager](https://careers.eutelsat.com/job/London-Data-Engineering-Manager-E18RU/1378948957/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS) | London, GB, E18RU | 2026-12-01 |
 | Media | 65 |  | ICEYE | [Staff Image Processing Engineer](https://jobs.ashbyhq.com/iceye/5613d6f6-24be-4ebf-9b0e-a2284fd21650) | Warsaw | 2026-11-24 |
 | Media | 64 |  | LiveEO | [Geospatial Software Engineer (f/m/x)](https://liveeo-gmbh.jobs.personio.com/job/2864893) | LiveEO GmbH Berlin Office (Hybrid) | 2026-10-28 |
 | Media | 64 |  | Loft Orbital | [Onboard Software Engineer - Peripheral Services](https://jobs.lever.co/loftorbital/e2428032-ee1a-4e34-a331-914aea52a93f) | Toulouse, Occitanie | 2026-09-22 |
 | Media | 64 |  | Loft Orbital | [Onboard Software Engineer - Hyperdrive](https://jobs.lever.co/loftorbital/9182f41f-2d8c-48ff-b914-49a408426e9e) | Toulouse, Occitanie | 2026-09-22 |
 | Media | 62 |  | ICEYE | [GIS Analyst](https://jobs.ashbyhq.com/iceye/dfa0bbaf-5c61-4127-a2e8-e55d06769a1d) | Espoo | 2026-11-30 |
-| Media | 62 |  | Airbus | [Synthetic Aperture Radar (SAR) Performance Engineer](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Synthetic-Aperture-Radar--SAR--Performance-Engineer_JR10448575-1) | Getafe Area | 2026-11-04 |
+| Media | 62 |  | Airbus | [Synthetic Aperture Radar (SAR) Performance Engineer](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Synthetic-Aperture-Radar--SAR--Performance-Engineer_JR10448575-1) | Getafe Area | 2026-11-05 |
+| Media | 61 | 🆕 | Quantum-Systems GmbH | [Computer Vision & AI Engineer - Interceptor C‑UAS (m/f/d)](https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/computer-vision-ai-engineer-interceptor-cuas-wessling-446478) | Wessling, Bayern, Germany | 2026-12-02 |
 | Media | 61 |  | ICEYE | [Senior MLOps Engineer, ISR](https://jobs.ashbyhq.com/iceye/89154c8e-6501-4012-b71b-8c6711588ffb) | Berlin | 2026-10-05 |
 | Media | 60 |  | Airbus | [Earth Observation Satellite System Engineer](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Earth-Observation-Satellite-System-Engineer_JR10423783) | Getafe Area | Posted 30+ Days Ago |
 | Media | 59 |  | Planet | [Senior Technical Program Manager, Solutions](https://job-boards.greenhouse.io/planetlabs/jobs/8306456) | Berlin, Germany | 2026-10-27 |
 | Media | 58 |  | LiveEO | [Senior Project Manager (f/m/x)](https://liveeo-gmbh.jobs.personio.com/job/2873911) | LiveEO GmbH Berlin (Onsite) | 2026-11-03 |
+| Media | 57 | 🆕 | Hive Autonomy | [Senior / Staff Machine Learning Engineer (AI Platform Lead)](https://www.arbeitnow.co.uk/jobs/companies/hive-autonomy/senior-staff-machine-learning-engineer-ai-platform-lead-london-76534) | London | 2026-12-03 |
 | Media | 57 |  | Jobgether | [Senior Data Scientist](https://jobs.lever.co/jobgether/8aa3363f-5557-4d3a-b2e9-2f6f348503f8) | Sweden | 2026-11-30 |
 | Media | 57 |  | Helsing | [Staff AI Research Engineer -  3D Computer Vision](https://helsing.ai/jobs/5028718101?gh_jid=5028718101) | Munich - Berlin - London - Paris | 2026-11-06 |
 | Media | 57 |  | Wayve | [Senior Machine Learning Engineer, AV Core](https://jobs.ashbyhq.com/wayve/c65879b5-065c-4c29-87ae-3b74f4be2f98) | London, United Kingdom | 2026-10-02 |
-| Media | 56 | 🆕 | Thales | [Bid & Project Manager of Earth Observation programs H/F](https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/Project-Manager-H-F_R0335745) | Toulouse | 2026-12-02 |
-| Media | 56 |  | Jobgether | [Engineering Team Lead - AI First](https://jobs.lever.co/jobgether/183023e1-760d-4bcd-a49e-b501078e61d8) | Portugal / Italy / Ireland / Netherlands / Chile / South Africa / Swi… | 2026-11-26 |
+| Media | 56 | 🆕 | Thales | [Bid & Project Manager of Earth Observation programs H/F](https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/Project-Manager-H-F_R0335745) | Toulouse | 2026-12-03 |
 | Media | 56 |  | Wayve | [Principal Research Scientist – Multimodal Reasoning & Embodied AI](https://jobs.ashbyhq.com/wayve/a4bd512b-36de-4a28-96b4-80e6b056ee4b) | Sunnyvale, California USA / London, United Kingdom | 2026-11-10 |
 | Media | 56 |  | Wayve | [Engineering Manager, Runtime Platform, Robot Software](https://jobs.ashbyhq.com/wayve/34758430-ea52-4ebd-a850-0ea518a41385) | London, United Kingdom | 2026-10-02 |
 | Media | 55 | 🆕 | Jobgether | [Staff Engineer/ Tech Lead](https://jobs.lever.co/jobgether/b30dbe80-47a7-46ac-89de-f54ce74968dc) | Switzerland | 2026-12-02 |
@@ -65,104 +66,104 @@ Filtri e ordinamento: [`docs/index.html`](docs/index.html) · Excel: [`docs/offe
 | Media | 54 |  | Jobgether | [Engineering Manager - Payroll](https://jobs.lever.co/jobgether/e73979c2-586f-42e6-a55c-a5bfda43ec05) | UK | 2026-11-30 |
 | Media | 54 |  | ESA | [FORUM Project Manager](https://jobs.esa.int/job/Noordwijk-FORUM-Project-Manager/1458816433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS) | Noordwijk, NL | 2026-11-19 |
 | Media | 54 | 🆕 | Wayve | [Engineering Manager, Data Enrichment](https://jobs.ashbyhq.com/wayve/f0c54810-4391-4965-93ca-2000a24199b6) | London, United Kingdom | 2026-10-14 |
-| Media | 52 |  | Jobgether | [Senior Research Scientist 3D Reconstruction & Spatial AI](https://jobs.lever.co/jobgether/f5a0241f-e3f5-41c5-a2d2-853ec0543c58) | Switzerland | 2026-11-25 |
+| Media | 53 | 🆕 | Harmattan Ai | [Machine Learning Engineer (Detect & Track Distillation)](https://www.arbeitnow.ch/jobs/companies/harmattan-ai/machine-learning-engineer-detect-track-distillation-zurich-187042) | Zurich / Lausanne | 2026-12-03 |
 | Media | 52 |  | ICEYE | [Lead, AI Hardware Design Skunkworks](https://jobs.ashbyhq.com/iceye/7270373f-9e9c-4608-b492-39afa380fb48) | Valencia | 2026-11-11 |
 | Media | 52 |  | Wayve | [Tech Lead - Remote Assist, Robotaxi](https://jobs.ashbyhq.com/wayve/bdf6686e-52e9-45b6-9cf3-3de9645a9b04) | London, United Kingdom | 2026-10-04 |
+| Media | 51 | 🆕 | Robin Radar | [Deep Learning Engineer](https://www.arbeitnow.nl/jobs/companies/robin-radar/deep-learning-engineer-the-hague-363975) | Delft | 2026-12-03 |
 | Media | 51 |  | Jobgether | [Senior Engineering Manager](https://jobs.lever.co/jobgether/5670ec9b-541d-4a59-b42b-48e24fe3638c) | Belgium / Austria | 2026-11-30 |
-| Media | 51 |  | Jobgether | [Senior Software Engineer / Tech Lead (AI)](https://jobs.lever.co/jobgether/9990af7e-a826-45a6-aa37-a54441e83fe7) | Switzerland | 2026-11-26 |
-| Media | 51 | 🆕 | Planet | [Senior Director of Engineering - Civil Government and Commercial](https://job-boards.greenhouse.io/planetlabs/jobs/8324236) | Ljubljana, Slovenia / Haarlem, Netherlands / Berlin, Germany | 2026-10-27 |
-| Media | 50 | 🆕 | idealo internet GmbH | [Abschlussarbeit Applied AI - Machine Learning & AI Agents (m/w/d)](https://www.arbeitnow.com/jobs/companies/idealo-internet-gmbh/abschlussarbeit-applied-ai-machine-learning-ai-agents-berlin-161025) | Berlin, Berlin, Deutschland | 2026-12-02 |
-| Media | 50 | 🆕 | Planet | [Data Scientist, Product](https://job-boards.greenhouse.io/planetlabs/jobs/8433106) | Graz, Austria / Haarlem, Netherlands / Ljubljana, Slovenia | 2026-12-01 |
-| Media | 50 |  | Jobgether | [Senior Data Scientist (Freelance)](https://jobs.lever.co/jobgether/9b0d83cb-b8fc-46ee-b11a-930c7611feb6) | Switzerland | 2026-11-26 |
+| Media | 51 |  | Jobgether | [Engineering Team Lead - AI First](https://jobs.lever.co/jobgether/183023e1-760d-4bcd-a49e-b501078e61d8) | Portugal / Italy / Ireland / Netherlands / Chile / South Africa / Swi… | 2026-11-26 |
+| Media | 51 | 🆕 | Planet | [Senior Director of Engineering - Civil Government and Commercial](https://job-boards.greenhouse.io/planetlabs/jobs/8318600) | Berlin, Germany / Haarlem, Netherlands / Ljubljana, Slovenia | 2026-10-27 |
+| Media | 50 | 🆕 | Checkout.com | [Senior Machine Learning Engineer](https://www.arbeitnow.nl/jobs/companies/checkoutcom/senior-machine-learning-engineer-amsterdam-412796) | Amsterdam | 2026-12-03 |
+| Media | 50 | 🆕 | Polarsteps | [Backend Team Lead](https://www.arbeitnow.nl/jobs/companies/polarsteps/backend-team-lead-amsterdam-418837) | Amsterdam | 2026-12-03 |
+| Media | 50 | 🆕 | Planet | [Data Scientist, Product](https://job-boards.greenhouse.io/planetlabs/jobs/8433105) | Ljubljana, Slovenia / Haarlem, Netherlands / Graz, Austria | 2026-12-01 |
 | Media | 50 |  | Wayve | [Engineering Manager - Compute and Data Platform](https://jobs.ashbyhq.com/wayve/6ac4d9d0-f0e2-47a1-b0ef-712c9bde1d4d) | London, United Kingdom | 2026-11-04 |
-| Bassa | 49 | 🆕 | Deliveroo | [Machine Learning Engineering Manager - Personalisation](https://www.arbeitnow.co.uk/jobs/companies/deliveroo/machine-learning-engineering-manager-personalisation-london-290250) | London, England, United Kingdom | 2026-12-02 |
-| Bassa | 49 | 🆕 | Taktile | [Engineering Team Lead](https://www.arbeitnow.com/jobs/companies/taktile/engineering-team-lead-berlin-319534) | Berlin Office | 2026-12-02 |
 | Bassa | 49 |  | Jobgether | [Expert AI Engineer](https://jobs.lever.co/jobgether/6ebff4e5-14ce-4b0b-b25f-c67299ee8f72) | Poland | 2026-11-30 |
 | Bassa | 49 |  | Jobgether | [Staff DevOps Engineer, AI Security](https://jobs.lever.co/jobgether/1f1d710f-a2b1-4f8e-a997-bfab528dd22e) | Netherlands | 2026-11-27 |
-| Bassa | 49 |  | QinetiQ | [Naimuri - Technical Lead Defence](https://careers.qinetiq.com/job/Manchester-Naimuri-Technical-Lead-Defence-Engl/1452198533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS) | Manchester, England, United Kingdom | 2026-11-26 |
 | Bassa | 49 |  | ICEYE | [Forward Deployed AI Engineer, Finland](https://jobs.ashbyhq.com/iceye/b6afce4f-317c-4154-82c6-dcd5fa9895ae) | Espoo | 2026-10-19 |
 | Bassa | 49 |  | ICEYE | [Forward Deployed AI Engineer, Portugal](https://jobs.ashbyhq.com/iceye/2ef68fcc-6ce8-476e-8c94-6e7b099842e9) | Lisbon / Portugal | 2026-10-15 |
 | Bassa | 49 |  | Wayve | [Principal Machine Learning Engineer, Driving Product](https://jobs.ashbyhq.com/wayve/9e02479e-88c0-4e01-bb43-993d9ad5d5c7) | London, United Kingdom | 2026-10-15 |
 | Bassa | 49 |  | Planet | [Senior Engineering Program Manager](https://job-boards.greenhouse.io/planetlabs/jobs/8221607) | Berlin, Germany | 2026-09-23 |
 | Bassa | 49 |  | ICEYE | [Forward Deployed AI Engineer, Germany](https://jobs.ashbyhq.com/iceye/f1923306-9ffa-4b2f-bee3-c7472c711167) | Munich / Neuss / Berlin | 2026-08-21 |
 | Bassa | 48 | 🆕 | Kayak | [Machine Learning Engineer Manager](https://www.arbeitnow.com/jobs/companies/kayak/machine-learning-engineer-manager-berlin-87150) | Berlin Office | 2026-12-02 |
-| Bassa | 48 |  | Mistral AI | [Engineering Manager, Serverless Containers](https://www.arbeitnow.fr/jobs/companies/mistralai/engineering-manager-serverless-containers-paris-210638) | Paris | 2026-12-01 |
-| Bassa | 48 |  | Jobgether | [Head of Data & Analytics (iGaming)](https://jobs.lever.co/jobgether/076bcfae-d0ba-4b59-b7d4-3523fc5a00a7) | Belgium / Ireland / France / UK / Netherlands / Switzerland / Romania… | 2026-11-27 |
+| Bassa | 48 | 🆕 | Jobgether | [Head of Data & Analytics (iGaming)](https://jobs.lever.co/jobgether/3fe4d00a-4a2e-4660-b282-fe9e00d3ddd6) | UK / Netherlands / Switzerland / Spain / Germany / Italy / Portugal | 2026-11-27 |
 | Bassa | 47 |  | Jobgether | [Engineering Manager](https://jobs.lever.co/jobgether/c81e9b0a-ec2a-4934-a5f3-15d56f3a7f5b) | Poland | 2026-11-30 |
 | Bassa | 46 |  | Jobgether | [Team Lead: Engineers - Remote (Chicago)](https://jobs.lever.co/jobgether/464ef6ee-c9b6-4b83-ae4f-7df7861f8ad2) | Chicago | 2026-12-01 |
 | Bassa | 46 |  | Jobgether | [Technical Lead (AWS & AI Engineering) Remote (Philadelphia)](https://jobs.lever.co/jobgether/1ab7d239-5e2a-4dc0-8ad0-c5bf431303e8) | Philadelphia | 2026-12-01 |
 | Bassa | 46 |  | Jobgether | [Principal Software Engineer (Cloud and AI Platforms) - Remote (Dallas)](https://jobs.lever.co/jobgether/6fd64f4d-86db-4c87-b6ca-1d0f3276ce49) | Dallas | 2026-11-30 |
 | Bassa | 46 |  | Jobgether | [Senior Data Scientist - Research EU/UK (m/f/x)](https://jobs.lever.co/jobgether/30efe880-0fd1-49b9-8181-5ac2c4b44185) | Germany | 2026-11-27 |
-| Bassa | 46 |  | Jobgether | [Engineering Manager (Payments)](https://jobs.lever.co/jobgether/09504694-cb9a-4c44-bd6f-8153206320ef) | Portugal | 2026-11-25 |
+| Bassa | 46 |  | Jobgether | [Senior Software Engineer / Tech Lead (AI)](https://jobs.lever.co/jobgether/9990af7e-a826-45a6-aa37-a54441e83fe7) | Switzerland | 2026-11-26 |
 | Bassa | 45 | 🆕 | Jobgether | [Senior Director – Lead Architect (Agentic AI & Agentic Commerce Archi…](https://jobs.lever.co/jobgether/7a16b693-16a8-4718-b725-2d64b747db7e) | Spain | 2026-12-02 |
+| Bassa | 45 |  | Jobgether | [Senior Data Scientist (Freelance)](https://jobs.lever.co/jobgether/9b0d83cb-b8fc-46ee-b11a-930c7611feb6) | Switzerland | 2026-11-26 |
 | Bassa | 45 |  | Planet | [Technical Program Manager, Solutions](https://job-boards.greenhouse.io/planetlabs/jobs/8396499) | Ljubljana, Slovenia | 2026-11-24 |
 | Bassa | 45 |  | Wayve | [Machine Learning Engineer, Synthetic Data](https://jobs.ashbyhq.com/wayve/b52585d5-ed8a-4ec8-90f5-2cd06b766e73) | London, United Kingdom | 2026-10-28 |
 | Bassa | 45 |  | Wayve | [Tech Lead - Autonomy Performance, Robotaxi](https://jobs.ashbyhq.com/wayve/e457992b-17a7-44eb-8e08-0482a5632386) | London, United Kingdom | 2026-10-09 |
 | Bassa | 45 |  | Thales | [Digital Ground Architect for Earth Observation](https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/Digital-Ground-Architect-for-Earth-Observation_R0322925-1) | Toulouse | Posted 30+ Days Ago |
+| Bassa | 44 | 🆕 | RIZM | [Senior ML Engineer – Energy Forecasting (m/f/x)](https://www.arbeitnow.com/jobs/companies/rizm/senior-ml-engineer-energy-forecasting-munster-346104) | Münster / Munich | 2026-12-02 |
+| Bassa | 44 |  | QinetiQ | [Naimuri - Technical Lead Defence](https://careers.qinetiq.com/job/Manchester-Naimuri-Technical-Lead-Defence-Engl/1452198533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS) | Manchester, England, United Kingdom | 2026-11-26 |
 | Bassa | 44 |  | Open Cosmos | [Project Manager, Software Engineering](https://careers.open-cosmos.com/jobs/8751178-project-manager-software-engineering) | Didcot, United Kingdom / Pallini, Greece / Barcelona, Spain / Coimbra… | 2026-11-16 |
 | Bassa | 44 |  | Loft Orbital | [Full Stack Engineer - AI Marketplace](https://jobs.lever.co/loftorbital/f5f9edbc-3e8c-4eb3-b757-25cfcbf8e7fa) | Toulouse, Occitanie | 2026-09-07 |
+| Bassa | 43 | 🆕 | Jobgether | [Generative AI Specialist (content creation platform)](https://jobs.lever.co/jobgether/9e14a5dd-0e17-4534-9efe-666ab523dfc1) | Germany | 2026-12-03 |
+| Bassa | 43 | 🆕 | Quantum-Systems GmbH | [Senior Robotics & Machine Learning Engineer (m/f/d)](https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-robotics-machine-learning-engineer-munchen-269098) | München, Bayern, Germany | 2026-12-02 |
 | Bassa | 43 | 🆕 | Jobgether | [Media Buyer Team Lead (FB) / Partner Company](https://jobs.lever.co/jobgether/08422713-3330-445c-ac50-0fbee49478ec) | Netherlands / Portugal / France / Switzerland / Germany | 2026-12-02 |
 | Bassa | 43 | 🆕 | Jobgether | [Tech Lead – Full Stack - Transport - Nantes](https://jobs.lever.co/jobgether/78f3e42f-e595-4fd5-b1db-2a117a94abea) | France | 2026-12-02 |
 | Bassa | 43 |  | Jobgether | [Engineering Manager – Customer Experience](https://jobs.lever.co/jobgether/48771e61-2c45-43e8-ac83-f18ec06dd153) | Argentina / Colombia | 2026-11-30 |
 | Bassa | 43 |  | Wayve | [Lead Technical Program Manager, Data](https://jobs.ashbyhq.com/wayve/192550ad-e0f6-42d1-a704-414671527a05) | Sunnyvale, California USA / London, United Kingdom | 2026-10-02 |
 | Bassa | 43 |  | Astroscale | [Senior Computer Vision Engineer](https://astroscale.bamboohr.com/careers/689) | Oxfordshire UK, Didcot | non indicata |
-| Bassa | 42 | 🆕 | Metyis AG | [Data Engineering Manager](https://www.arbeitnow.nl/jobs/companies/metyis-ag/data-engineering-manager-amsterdam-435047) | Amsterdam, Noord-Holland, Netherlands | 2026-12-02 |
-| Bassa | 42 |  | Jobgether | [Media Buying Team Lead](https://jobs.lever.co/jobgether/0426c415-dad1-4a04-bead-94871f112334) | Spain | 2026-11-25 |
-| Bassa | 42 |  | Jobgether | [Implementation Team Lead](https://jobs.lever.co/jobgether/2386ecd0-a540-4ae4-85fe-9d3704ae4a2f) | Ireland / UK | 2026-11-25 |
-| Bassa | 42 |  | Jobgether | [Engineering Manager, Cloud Platform](https://jobs.lever.co/jobgether/42d18a30-7f04-4ba0-958a-6254afd330ea) | Netherlands | 2026-11-25 |
+| Bassa | 42 | 🆕 | Nebius | [Senior Applied Scientist, Efficient LLM Inference & Model Optimization](https://www.arbeitnow.com/jobs/companies/nebius/senior-applied-scientist-efficient-llm-inference-model-optimization-berlin-222161) | Berlin / Zurich | 2026-12-02 |
 | Bassa | 42 |  | Safran.AI | [Engineering Manager DevOps (H/F)](https://jobs.lever.co/safran-ai/9304b7d7-69c2-4e54-80cf-8cdd47fdb007) | Paris | 2026-11-24 |
 | Bassa | 42 |  | Wayve | [Staff Machine Learning Engineer - Ops](https://jobs.ashbyhq.com/wayve/929b2cb4-a3da-4038-ab3c-62cf6f220adb) | London, United Kingdom | 2026-10-02 |
 | Bassa | 42 |  | Hydrosat | [AI Native Product Delivery Manager](https://careers.hydrosat.com/o/ai-native-product-delivery-manager) | Luxembourg, Luxembourg, Luxembourg | 2026-08-05 |
+| Bassa | 41 | 🆕 | Teampicnic | [Staff AI Engineer - Agentic Shopping](https://www.arbeitnow.nl/jobs/companies/teampicnic/staff-ai-engineer-agentic-shopping-amsterdam-274054) | Amsterdam | 2026-12-03 |
 | Bassa | 41 |  | Jobgether | [Clinical Lead Project Manager](https://jobs.lever.co/jobgether/b01aa2c5-6cf5-4b91-a406-62f6fd04cd9c) | Greece | 2026-11-30 |
 | Bassa | 40 |  | Jobgether | [Senior AI Engineer](https://jobs.lever.co/jobgether/e157dd36-aec8-461d-8525-227e230c38ac) | Bulgaria | 2026-11-30 |
+| Bassa | 39 | 🆕 | Mistral AI | [Applied AI Engineer](https://www.arbeitnow.com/jobs/companies/mistralai/applied-ai-engineer-munich-117983) | Munich / London / Paris | 2026-12-03 |
+| Bassa | 39 | 🆕 | Encord | [Research Engineer](https://www.arbeitnow.co.uk/jobs/companies/encord/research-engineer-london-70501) | London | 2026-12-02 |
 | Bassa | 39 | 🆕 | Jobgether | [Head of Data Warehouse (gn)](https://jobs.lever.co/jobgether/8ef78cfe-583a-4fae-befc-c754b9b812b7) | Germany | 2026-12-02 |
 | Bassa | 39 |  | Jobgether | [Senior DevOps Engineer — AI-Native Automation Platforms](https://jobs.lever.co/jobgether/65328240-ba24-49a3-b8a8-fe3fb2e0a9aa) | Belgium / Italy / South Africa / Nigeria | 2026-12-01 |
 | Bassa | 39 |  | Jobgether | [Engineering Manager - Frontend - Consumer](https://jobs.lever.co/jobgether/7fc3f08c-9772-45d2-a356-92f0b8c7112a) | Switzerland | 2026-11-30 |
 | Bassa | 39 |  | Jobgether | [Senior Applied Scientist - Remote (Portland)](https://jobs.lever.co/jobgether/e7d21bae-6600-4af9-a50e-ca9baa2c507b) | Portland | 2026-11-27 |
 | Bassa | 39 |  | Jobgether | [Senior Applied Scientist - Remote (Philadelphia)](https://jobs.lever.co/jobgether/f3e9b1f4-d23f-45c6-8fcc-0ac1f617cd1c) | Philadelphia | 2026-11-27 |
 | Bassa | 39 |  | Planet | [Program Manager, German Civil Government](https://job-boards.greenhouse.io/planetlabs/jobs/8226128) | Berlin, Germany | 2026-09-30 |
-| Bassa | 38 |  | Jobgether | [Team Lead Software Engineering](https://jobs.lever.co/jobgether/8d47bfd3-1c6b-4a6e-bf54-75f75c11911f) | Germany | 2026-11-25 |
 | Bassa | 38 |  | QinetiQ | [Technical Lead](https://careers.qinetiq.com/job/Manchester-Technical-Lead-Engl/1266596701/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS) | Manchester, England, United Kingdom | 2026-11-08 |
 | Bassa | 38 |  | Thales | [Artificial Intelligence Space Engineer](https://thales.wd3.myworkdayjobs.com/Careers/job/Roma/Artificial-Intelligence-Space-Engineer_R0210027) | Roma | Posted 30+ Days Ago |
 | Bassa | 38 | 🆕 | Astroscale | [Computer Vision Engineer (M/F)](https://astroscale.bamboohr.com/careers/739) | France, Toulouse | non indicata |
+| Bassa | 37 | 🆕 | Northrop Grumman | [Principal Data Scientist - Machine Learning](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/Principal-Data-Scientist---Machine-Learning_R10258252-1) | 2 Locations | 2026-12-03 |
 | Bassa | 37 |  | Jobgether | [Contractor - Senior Project Manager (Data)](https://jobs.lever.co/jobgether/7486896c-1ed3-4c38-a1eb-99b5cf662bd9) | UK | 2026-11-30 |
 | Bassa | 37 |  | Jobgether | [Senior IT Project Manager - Commercial Transformation & eCommerce (Ph…](https://jobs.lever.co/jobgether/43a237c2-378c-46c8-ae92-d833341db792) | Poland | 2026-11-30 |
 | Bassa | 37 |  | Jobgether | [Senior IT Project Manager – Laboratory Systems in Pharma](https://jobs.lever.co/jobgether/2269f9ba-a397-4416-9074-ffb8b6463709) | Portugal | 2026-11-26 |
-| Bassa | 37 |  | Jobgether | [Senior Regulatory Engineer, AI/ML SaMD](https://jobs.lever.co/jobgether/dae97294-a2ea-483a-ba85-43287a7195fd) | Switzerland | 2026-11-25 |
-| Bassa | 37 |  | Airbus | [SAR Systems Engineer](https://ag.wd3.myworkdayjobs.com/Airbus/job/Portsmouth/Systems-Engineer_JR10433681) | Portsmouth | 2026-11-25 |
+| Bassa | 37 |  | Airbus | [SAR Systems Engineer](https://ag.wd3.myworkdayjobs.com/Airbus/job/Portsmouth/Systems-Engineer_JR10433681) | Portsmouth | 2026-11-26 |
 | Bassa | 37 |  | Wayve | [Staff Software Engineer, AI Libraries](https://jobs.ashbyhq.com/wayve/000a7973-cec6-401c-818a-06781f1f6644) | London, United Kingdom | 2026-10-14 |
 | Bassa | 37 |  | Safran.AI | [AI Engineer (H/F)](https://jobs.lever.co/safran-ai/3eedd99a-7f79-4bff-8b8c-46b195ead6c3) | Paris | 2026-10-13 |
 | Bassa | 37 |  | Wayve | [Software Engineer, AI Libraries](https://jobs.ashbyhq.com/wayve/82f389e1-b856-4157-ab24-f83f467329e5) | London, United Kingdom | 2026-10-05 |
 | Bassa | 37 |  | Wayve | [Staff Validation Systems Engineer, AI Validation](https://jobs.ashbyhq.com/wayve/eef6a32a-f223-4072-8db0-6bf1ca03f3c7) | London, United Kingdom | 2026-10-03 |
 | Bassa | 37 |  | Thales | [Ingénieur Docteur en traitement du signal RADAR-SAR H/F](https://thales.wd3.myworkdayjobs.com/Careers/job/Elancourt/Ingnieur-Docteur-en-traitement-du-signal-RADAR-SAR-H-F_R0324957-1) | Elancourt | Posted 30+ Days Ago |
-| Bassa | 36 | 🆕 | Jobgether | [Principal Software Development Engineer in Test (AI-Driven Quality En…](https://jobs.lever.co/jobgether/3dfb6020-ac9d-4a6d-946f-334955b1c1fe) | Romania / Netherlands / Switzerland / UK / Ireland / Spain / Germany … | 2026-11-26 |
-| Bassa | 36 |  | Airbus | [Thèse CIFRE : Réduction de dimension non linéaire et Machine Learning…](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/Thse-CIFRE---Rduction-de-dimension-non-linaire-et-Machine-Learning-pour-la-simulation-numrique--H-F-_JR10459513-1) | Paris Area | 2026-11-26 |
+| Bassa | 36 |  | Airbus | [Thèse CIFRE : Réduction de dimension non linéaire et Machine Learning…](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/Thse-CIFRE---Rduction-de-dimension-non-linaire-et-Machine-Learning-pour-la-simulation-numrique--H-F-_JR10459513-1) | Paris Area | 2026-11-27 |
 | Bassa | 36 |  | QinetiQ | [Naimuri - Senior Data Scientist](https://careers.qinetiq.com/job/Manchester-Naimuri-Senior-Data-Scientist-Engl/1280625801/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS) | Manchester, England, United Kingdom | 2026-11-17 |
-| Bassa | 35 | 🆕 | Suitsupply | [Tech Lead](https://www.arbeitnow.nl/jobs/companies/suitsupply/tech-lead-amsterdam-259356) | Amsterdam | 2026-12-02 |
-| Bassa | 35 | 🆕 | Doctolib | [Team Lead Technical Support - Product (x/f/m)](https://www.arbeitnow.com/jobs/companies/doctolib/team-lead-technical-support-product-berlin-417298) | Berlin | 2026-12-01 |
+| Bassa | 35 | 🆕 | Mistral AI | [Senior Applied AI Engineer](https://www.arbeitnow.com/jobs/companies/mistralai/senior-applied-ai-engineer-munich-494843) | Munich / London / Paris | 2026-12-03 |
+| Bassa | 35 | 🆕 | Checkout.com | [Engineering Manager](https://www.arbeitnow.fr/jobs/companies/checkoutcom/engineering-manager-paris-376450) | Paris | 2026-12-03 |
+| Bassa | 35 | 🆕 | planetlabs | [Data Scientist, Product](https://www.arbeitnow.nl/jobs/companies/planetlabs/data-scientist-product-haarlem-39287) | Haarlem | 2026-12-03 |
 | Bassa | 35 |  | Jobgether | [Head of AI Filmmaking & Creative Production – naoo Originals](https://jobs.lever.co/jobgether/7379cd8f-e3c0-4641-9929-be3c3d9681b1) | South Africa | 2026-12-01 |
 | Bassa | 35 |  | Jobgether | [Game Designer, AI Expert Remote (Chicago)](https://jobs.lever.co/jobgether/c583f41d-7b1d-4a2e-8073-0b1471815a8b) | Chicago | 2026-11-30 |
 | Bassa | 35 |  | Jobgether | [Tech Lead IA & Arquitecto/a software](https://jobs.lever.co/jobgether/7916b7a6-7da0-4f45-bba6-dff1d67922e3) | Spain | 2026-11-26 |
-| Bassa | 35 |  | Jobgether | [Senior Engineer, Data and ML Platform](https://jobs.lever.co/jobgether/d5b7d06c-57c5-4f1b-94ec-290a5c5ed0b6) | Switzerland | 2026-11-26 |
-| Bassa | 34 | 🆕 | Companion Group Ltd | [Senior AI Engineer](https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-ai-engineer-24424) | Remote job | 2026-12-02 |
+| Bassa | 34 | 🆕 | Quantum-Systems GmbH | [(Senior) ML Platform Engineer (m/f/d)](https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-ml-platform-engineer-gilching-309518) | Gilching, Bayern, Germany | 2026-12-02 |
 | Bassa | 34 | 🆕 | promantis GmbH | [Senior SAP Analytics & AI Consultant (m/w/d)](https://www.arbeitnow.com/jobs/companies/promantis-gmbh/senior-sap-analytics-ai-consultant-berlin-257730) | Berlin | 2026-12-02 |
 | Bassa | 34 | 🆕 | Jobgether | [AI & Cybersecurity Conformity Assessment Specialist – Machinery Safety](https://jobs.lever.co/jobgether/c49c23fe-9dcb-4bf7-9be5-e32212acfe0e) | Spain | 2026-12-02 |
-| Bassa | 34 |  | Jobgether | [Senior AI Agent Engineer – Banking (AI Native)](https://jobs.lever.co/jobgether/6631ceec-b238-49bb-8be1-76456539e8f4) | Spain | 2026-11-25 |
 | Bassa | 34 |  | Airbus | [Geospatial Commercial & Bid Manager](https://ag.wd3.myworkdayjobs.com/Airbus/job/Barcelona/Geospatial-Commercial---Bid-Manager_JR10350385) | Barcelona | Posted 30+ Days Ago |
 | Bassa | 33 |  | Jobgether | [Senior AI Fullstack Developer (Python focused)](https://jobs.lever.co/jobgether/74a0b214-f940-405e-8433-5cb77d343bab) | Poland | 2026-11-30 |
 | Bassa | 33 |  | Jobgether | [Engineering Program Manager](https://jobs.lever.co/jobgether/eb037f1e-ca50-47e2-90d8-d06a3991de08) | Poland | 2026-11-30 |
 | Bassa | 33 |  | Jobgether | [Project Manager](https://jobs.lever.co/jobgether/1428ad2b-e95c-4777-8378-8005141e3483) | Hungary / Denmark / Luxembourg / Finland / Sweden / Croatia / Estonia… | 2026-11-30 |
 | Bassa | 33 |  | Jobgether | [Program Director/ Project Manager - Remote (Chicago)](https://jobs.lever.co/jobgether/ae66d2b0-a01a-4c4d-b2d3-052614f501bd) | Chicago | 2026-11-26 |
-| Bassa | 33 |  | Airbus | [Senior Artificial Intelligence/Machine Learning Engineer (d/f/m)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Ulm-Area/Senior-Artificial-Intelligence-Machine-Learning-Engineer--d-f-m-_JR10443053-1) | Ulm Area | 2026-11-24 |
+| Bassa | 33 |  | Airbus | [Senior Artificial Intelligence/Machine Learning Engineer (d/f/m)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Ulm-Area/Senior-Artificial-Intelligence-Machine-Learning-Engineer--d-f-m-_JR10443053-1) | Ulm Area | 2026-11-25 |
 | Bassa | 32 |  | Jobgether | [Forward Deployed Engineer / On-Device ML / Speech AI Startup / Androi…](https://jobs.lever.co/jobgether/8eb99804-c0d2-4c76-8fde-d0669192a1b7) | Italy | 2026-12-01 |
-| Bassa | 32 |  | Jobgether | [Chief Technology Officer (Java / Agentic AI)](https://jobs.lever.co/jobgether/4daf458d-7395-4781-8b02-50b5e5fd34c9) | Italy | 2026-11-26 |
-| Bassa | 32 | 🆕 | Jobgether | [Senior Project Manager](https://jobs.lever.co/jobgether/1d843ad1-e6d3-497a-8696-107ee0f5d40c) | France / Switzerland / Spain | 2026-11-25 |
-| Bassa | 32 |  | Thales | [Tech Lead IA F/H](https://thales.wd3.myworkdayjobs.com/Careers/job/Vlizy-Villacoublay/Tech-Lead-IA-F-H_R0344884-1) | Vélizy-Villacoublay | 2026-11-18 |
+| Bassa | 32 |  | Thales | [Tech Lead IA F/H](https://thales.wd3.myworkdayjobs.com/Careers/job/Vlizy-Villacoublay/Tech-Lead-IA-F-H_R0344884-1) | Vélizy-Villacoublay | 2026-11-19 |
 | Bassa | 32 |  | Wayve | [Release Manager - AI Models](https://jobs.ashbyhq.com/wayve/c8056c08-472a-4d64-8d69-a6520083bf80) | London, United Kingdom | 2026-10-21 |
 | Bassa | 32 |  | RTX | [Principal Data Scientist & Machine Learning Researcher](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Gloucester-South-Gloucestershire/Principal-Data-Scientist---Machine-Learning-Researcher_01804570) | 3 Locations | Posted 30+ Days Ago |
 | Bassa | 31 |  | Jobgether | [Senior Fullstack .NET Engineer (AI-Driven Development)](https://jobs.lever.co/jobgether/f1090a82-63ad-4ffa-b262-2114672801a3) | Spain | 2026-11-30 |
+| Bassa | 31 | 🆕 | Jobgether | [Principal Software Development Engineer in Test (AI-Driven Quality En…](https://jobs.lever.co/jobgether/d9e39347-e51b-4892-bef7-52081eff060f) | Italy | 2026-11-26 |
+| Bassa | 30 | 🆕 | Mistral AI | [Technical Program Manager, Data Center Delivery](https://www.arbeitnow.fr/jobs/companies/mistralai/technical-program-manager-data-center-delivery-paris-227932) | Paris | 2026-12-03 |
 | Bassa | 30 |  | Jobgether | [Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)](https://jobs.lever.co/jobgether/52fa1e95-3f3c-42a9-a669-dd45bc7708b2) | France / Portugal / Netherlands / Switzerland | 2026-12-01 |
 | Bassa | 30 |  | Jobgether | [AI Specialist](https://jobs.lever.co/jobgether/5107c0ec-75cc-4fb2-9f92-a274dfd0e8cc) | Switzerland | 2026-11-26 |
+| Bassa | 30 |  | Jobgether | [Senior Engineer, Data and ML Platform](https://jobs.lever.co/jobgether/d5b7d06c-57c5-4f1b-94ec-290a5c5ed0b6) | Switzerland | 2026-11-26 |
 | Bassa | 30 |  | Wayve | [Applied Scientist/Machine Learning Engineer, Gaia](https://jobs.ashbyhq.com/wayve/5d3baafc-4af6-47db-91a0-ee5cb2cf3e04) | London, United Kingdom | 2026-10-02 |
 | Bassa | 30 |  | ClearSpace | [On-board Data Handling Engineer](https://clearspace.bamboohr.com/careers/81) | London, London, City of | non indicata |
 <!-- RISULTATI:FINE -->
