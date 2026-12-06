@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:12:06.438002953Z",
+ "generated": "2026-12-06T19:05:31.836411686Z",
  "jobs": [
   {
    "key": "successfactors:https://jobs.esa.int:https://jobs.esa.int/job/Frascati-EO-Atmospheric-Scientist/1462958633/?feedId=null\u0026utm_source=J2WRSS\u0026utm_medium=rss\u0026utm_campaign=J2W_RSS",
@@ -288,6 +288,30 @@
    "new": false
   },
   {
+   "key": "arbeitnow:senior-computer-vision-engineer-munich-145403",
+   "company": "TYTAN Technologies GmbH",
+   "title": "Senior Computer Vision Engineer (m/f/d)",
+   "location": "Munich, Bayern, Germany",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-computer-vision-engineer-munich-145403",
+   "source": "Arbeitnow",
+   "published": "2026-12-06T06:32:07Z",
+   "score": 72,
+   "priority": "Media",
+   "matched": [
+    "computer vision",
+    "onboard",
+    "deep learning",
+    "pytorch",
+    "senior",
+    "python",
+    "sede: germany"
+   ],
+   "salary_ok": "n.d.",
+   "first_seen": "2026-12-06T19:05:31.836411686Z",
+   "new": true
+  },
+  {
    "key": "ashby:iceye:0eb95e83-1fa9-4055-bfc9-93a70d680c91",
    "company": "ICEYE",
    "title": "Production Team Lead",
@@ -317,6 +341,37 @@
    "salary_ok": "n.d.",
    "first_seen": "2026-12-03T19:07:53.514139639Z",
    "new": false
+  },
+  {
+   "key": "teamtailor:https://careers.open-cosmos.com:133cc451-e336-47f7-9aae-7c455e414442",
+   "company": "Open Cosmos",
+   "title": "Edge Computing Software Engineer, Earth Observation",
+   "location": "Didcot, United Kingdom",
+   "remote": false,
+   "department": "DATA",
+   "url": "https://careers.open-cosmos.com/jobs/8478374-edge-computing-software-engineer-earth-observation",
+   "source": "Teamtailor",
+   "published": "2026-09-30T10:09:08Z",
+   "sector": "Spazio – satelliti e dati EO",
+   "macro_sector": "Aerospazio",
+   "aerospace": "Sì",
+   "company_rating": 7,
+   "country": "Spagna / Portogallo / UK",
+   "score": 71,
+   "priority": "Media",
+   "matched": [
+    "earth observation",
+    "geospatial",
+    "on board",
+    "satellite",
+    "satellites",
+    "image processing",
+    "python",
+    "sede: united kingdom"
+   ],
+   "salary_ok": "n.d.",
+   "first_seen": "2026-12-06T19:05:31.836411686Z",
+   "new": true
   },
   {
    "key": "teamtailor:https://leafspace.teamtailor.com:6c7171f2-17fa-4afe-acfb-6ee68e52a29b",
@@ -1081,8 +1136,8 @@
    "remote": false,
    "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/Project-Manager-H-F_R0335745",
    "source": "Workday",
-   "published": "2026-12-03T00:00:00Z",
-   "published_note": "Posted 3 Days Ago",
+   "published": "2026-12-02T00:00:00Z",
+   "published_note": "Posted 4 Days Ago",
    "sector": "Spazio – costruttore di satelliti",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -1391,30 +1446,6 @@
    "new": true
   },
   {
-   "key": "arbeitnow:machine-learning-engineer-london-385139",
-   "company": "Gigaton",
-   "title": "Machine Learning Engineer",
-   "location": "London",
-   "remote": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gigaton/machine-learning-engineer-london-385139",
-   "source": "Arbeitnow",
-   "published": "2026-12-05T09:40:16Z",
-   "score": 52,
-   "priority": "Media",
-   "matched": [
-    "machine learning",
-    "pytorch",
-    "team lead",
-    "lead",
-    "principal",
-    "python",
-    "sede: london"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-05T19:05:41.537210791Z",
-   "new": true
-  },
-  {
    "key": "ashby:iceye:7270373f-9e9c-4608-b492-39afa380fb48",
    "company": "ICEYE",
    "title": "Lead, AI Hardware Design Skunkworks",
@@ -1491,7 +1522,7 @@
    ],
    "salary_ok": "n.d.",
    "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
+   "new": false
   },
   {
    "key": "lever:jobgether:5670ec9b-541d-4a59-b42b-48e24fe3638c",
@@ -1521,15 +1552,15 @@
    "new": false
   },
   {
-   "key": "greenhouse:planetlabs:8324236",
+   "key": "greenhouse:planetlabs:8324235",
    "company": "Planet",
    "title": "Senior Director of Engineering - Civil Government and Commercial",
-   "location": "Ljubljana, Slovenia / Berlin, Germany / Haarlem, Netherlands",
+   "location": "Haarlem, Netherlands / Berlin, Germany / Ljubljana, Slovenia",
    "remote": false,
    "department": "Solutions (SWE)",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8324236",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8324235",
    "source": "Greenhouse",
-   "published": "2026-10-27T15:04:11Z",
+   "published": "2026-10-27T15:04:08Z",
    "sector": "Spazio – EO",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -1543,10 +1574,10 @@
     "copernicus",
     "lead",
     "senior",
-    "sede: germany"
+    "sede: netherlands"
    ],
    "salary_ok": "n.d.",
-   "first_seen": "2026-12-05T07:12:10.160060798Z",
+   "first_seen": "2026-12-06T19:05:31.836411686Z",
    "new": true
   },
   {
@@ -1579,7 +1610,7 @@
    ],
    "salary_ok": "n.d.",
    "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
+   "new": false
   },
   {
    "key": "ashby:wayve:6ac4d9d0-f0e2-47a1-b0ef-712c9bde1d4d",
@@ -1609,12 +1640,12 @@
    "new": false
   },
   {
-   "key": "arbeitnow:lead-solutions-architect-generative-ai-emea-emerging-dnb-64566",
+   "key": "arbeitnow:lead-solutions-architect-generative-ai-emea-emerging-dnb-amsterdam-228633",
    "company": "databricks",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": " / Amsterdam",
+   "location": "Amsterdam",
    "remote": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/databricks/lead-solutions-architect-generative-ai-emea-emerging-dnb-64566",
+   "url": "https://www.arbeitnow.nl/jobs/companies/databricks/lead-solutions-architect-generative-ai-emea-emerging-dnb-amsterdam-228633",
    "source": "Arbeitnow",
    "published": "2026-12-05T06:55:21Z",
    "score": 49,
@@ -1630,7 +1661,7 @@
     "sede: amsterdam"
    ],
    "salary_ok": "n.d.",
-   "first_seen": "2026-12-06T07:12:06.438002953Z",
+   "first_seen": "2026-12-06T19:05:31.836411686Z",
    "new": true
   },
   {
@@ -1654,7 +1685,7 @@
    ],
    "salary_ok": "n.d.",
    "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
+   "new": false
   },
   {
    "key": "lever:jobgether:6ebff4e5-14ce-4b0b-b25f-c67299ee8f72",
@@ -1887,6 +1918,27 @@
    "salary_ok": "n.d.",
    "first_seen": "2026-12-03T19:07:53.514139639Z",
    "new": false
+  },
+  {
+   "key": "arbeitnow:senior-engineering-manager-platform-infrastructure-47338",
+   "company": "Elastic",
+   "title": "Senior Engineering Manager - Platform Infrastructure",
+   "location": "",
+   "remote": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/senior-engineering-manager-platform-infrastructure-47338",
+   "source": "Arbeitnow",
+   "published": "2026-12-05T12:55:19Z",
+   "score": 47,
+   "priority": "Bassa",
+   "matched": [
+    "onboard",
+    "engineering manager",
+    "lead",
+    "senior"
+   ],
+   "salary_ok": "n.d.",
+   "first_seen": "2026-12-06T19:05:31.836411686Z",
+   "new": true
   },
   {
    "key": "lever:jobgether:c81e9b0a-ec2a-4934-a5f3-15d56f3a7f5b",
@@ -2180,7 +2232,7 @@
    ],
    "salary_ok": "n.d.",
    "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
+   "new": false
   },
   {
    "key": "successfactors:https://careers.qinetiq.com:https://careers.qinetiq.com/job/Manchester-Naimuri-Technical-Lead-Defence-Engl/1452198533/?feedId=null\u0026utm_source=J2WRSS\u0026utm_medium=rss\u0026utm_campaign=J2W_RSS",
@@ -2210,6 +2262,34 @@
    "new": false
   },
   {
+   "key": "teamtailor:https://careers.open-cosmos.com:c3d4fbc9-a42e-46d9-ae16-4c26ca92ac7c",
+   "company": "Open Cosmos",
+   "title": "Project Manager, Software Engineering",
+   "location": "Didcot, United Kingdom / Pallini, Greece / Barcelona, Spain / Coimbra, Portugal / Palma, Spain / Porto, Portugal / La Laguna, Spain",
+   "remote": false,
+   "department": "DATA",
+   "url": "https://careers.open-cosmos.com/jobs/8751178-project-manager-software-engineering",
+   "source": "Teamtailor",
+   "published": "2026-11-16T21:34:10Z",
+   "sector": "Spazio – satelliti e dati EO",
+   "macro_sector": "Aerospazio",
+   "aerospace": "Sì",
+   "company_rating": 7,
+   "country": "Spagna / Portogallo / UK",
+   "score": 44,
+   "priority": "Bassa",
+   "matched": [
+    "geospatial",
+    "satellite",
+    "image processing",
+    "project manager",
+    "sede: spain"
+   ],
+   "salary_ok": "n.d.",
+   "first_seen": "2026-12-06T19:05:31.836411686Z",
+   "new": true
+  },
+  {
    "key": "lever:loftorbital:f5f9edbc-3e8c-4eb3-b757-25cfcbf8e7fa",
    "company": "Loft Orbital",
    "title": "Full Stack Engineer - AI Marketplace",
@@ -2237,30 +2317,6 @@
    "salary_ok": "n.d.",
    "first_seen": "2026-11-23T11:28:37.376858881Z",
    "new": false
-  },
-  {
-   "key": "arbeitnow:senior-ai-rd-engineer-performance-pre-training-heidelberg-382234",
-   "company": "Alephalpha",
-   "title": "Senior AI R\u0026D Engineer - Performance - Pre-training (f/m/d)",
-   "location": "Heidelberg",
-   "remote": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/alephalpha/senior-ai-rd-engineer-performance-pre-training-heidelberg-382234",
-   "source": "Arbeitnow",
-   "published": "2026-12-05T03:43:05Z",
-   "score": 43,
-   "priority": "Bassa",
-   "matched": [
-    "deep learning",
-    "machine learning",
-    "pytorch",
-    "foundation model",
-    "foundation models",
-    "senior",
-    "python"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
   },
   {
    "key": "lever:jobgether:08422713-3330-445c-ac50-0fbee49478ec",
@@ -2403,8 +2459,8 @@
    "remote": false,
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Portsmouth/Systems-Engineer_JR10433681",
    "source": "Workday",
-   "published": "2026-12-04T00:00:00Z",
-   "published_note": "Posted 2 Days Ago",
+   "published": "2026-12-03T00:00:00Z",
+   "published_note": "Posted 3 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -2471,6 +2527,27 @@
    "salary_ok": "n.d.",
    "first_seen": "2026-11-23T12:13:49.266005784Z",
    "new": false
+  },
+  {
+   "key": "arbeitnow:engineering-manager-swap-labs-london-311516",
+   "company": "Swap",
+   "title": "Engineering Manager, Swap Labs",
+   "location": "London",
+   "remote": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/swap/engineering-manager-swap-labs-london-311516",
+   "source": "Arbeitnow",
+   "published": "2026-12-06T06:40:10Z",
+   "score": 41,
+   "priority": "Bassa",
+   "matched": [
+    "engineering manager",
+    "machine learning",
+    "lead",
+    "sede: london"
+   ],
+   "salary_ok": "n.d.",
+   "first_seen": "2026-12-06T19:05:31.836411686Z",
+   "new": true
   },
   {
    "key": "arbeitnow:director-of-machine-learning-viator-london-466383",
@@ -2614,7 +2691,7 @@
    ],
    "salary_ok": "n.d.",
    "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
+   "new": false
   },
   {
    "key": "lever:jobgether:8ef78cfe-583a-4fae-befc-c754b9b812b7",
@@ -2723,28 +2800,6 @@
    "new": true
   },
   {
-   "key": "arbeitnow:senior-ai-researcher-robotics-ai-heidelberg-429579",
-   "company": "Alephalpha",
-   "title": "(Senior) AI Researcher, Robotics AI (f/m/d)",
-   "location": "Heidelberg",
-   "remote": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/alephalpha/senior-ai-researcher-robotics-ai-heidelberg-429579",
-   "source": "Arbeitnow",
-   "published": "2026-12-05T03:43:05Z",
-   "score": 38,
-   "priority": "Bassa",
-   "matched": [
-    "machine learning",
-    "pytorch",
-    "foundation models",
-    "senior",
-    "python"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
-  },
-  {
    "key": "successfactors:https://careers.qinetiq.com:https://careers.qinetiq.com/job/Manchester-Technical-Lead-Engl/1266596701/?feedId=null\u0026utm_source=J2WRSS\u0026utm_medium=rss\u0026utm_campaign=J2W_RSS",
    "company": "QinetiQ",
    "title": "Technical Lead",
@@ -2840,50 +2895,6 @@
    "new": true
   },
   {
-   "key": "arbeitnow:senior-devops-engineer-ai-infrastructure-berlin-212124",
-   "company": "Stackfuel",
-   "title": "Senior DevOps Engineer AI / Infrastructure (w/m/d)",
-   "location": "Berlin",
-   "remote": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-devops-engineer-ai-infrastructure-berlin-212124",
-   "source": "Arbeitnow",
-   "published": "2026-12-05T03:43:08Z",
-   "score": 37,
-   "priority": "Bassa",
-   "matched": [
-    "tech lead",
-    "head",
-    "lead",
-    "senior",
-    "sede: berlin"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
-  },
-  {
-   "key": "arbeitnow:senior-devops-engineer-ai-infrastructure-berlin-12322",
-   "company": "Stackfuel",
-   "title": "Senior DevOps Engineer AI / Infrastructure (f/m/d)",
-   "location": "Berlin",
-   "remote": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-devops-engineer-ai-infrastructure-berlin-12322",
-   "source": "Arbeitnow",
-   "published": "2026-12-05T03:43:08Z",
-   "score": 37,
-   "priority": "Bassa",
-   "matched": [
-    "tech lead",
-    "head",
-    "lead",
-    "senior",
-    "sede: berlin"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
-  },
-  {
    "key": "arbeitnow:computer-vision-engineer-vio-lausanne-324598",
    "company": "Harmattan Ai",
    "title": "Computer Vision Engineer (VIO)",
@@ -2901,7 +2912,7 @@
    ],
    "salary_ok": "n.d.",
    "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
+   "new": false
   },
   {
    "key": "workday:boeing:/job/USA---Denver-CO/AI-Technical-Lead_JR2026529769-1",
@@ -2911,8 +2922,8 @@
    "remote": false,
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Denver-CO/AI-Technical-Lead_JR2026529769-1",
    "source": "Workday",
-   "published": "2026-12-05T00:00:00Z",
-   "published_note": "Posted Yesterday",
+   "published": "2026-12-04T00:00:00Z",
+   "published_note": "Posted 2 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -2936,8 +2947,8 @@
    "remote": false,
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/Principal-Data-Scientist---Machine-Learning_R10258252-1",
    "source": "Workday",
-   "published": "2026-12-03T00:00:00Z",
-   "published_note": "Posted 3 Days Ago",
+   "published": "2026-12-02T00:00:00Z",
+   "published_note": "Posted 4 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio e difesa",
    "aerospace": "Sì",
@@ -3142,6 +3153,27 @@
    "new": false
   },
   {
+   "key": "arbeitnow:senior-machine-learning-scientist-reasoning-systems-drug-discovery-london-181034",
+   "company": "Relationrx",
+   "title": "Senior Machine Learning Scientist, Reasoning Systems (Drug Discovery)",
+   "location": "London",
+   "remote": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/relationrx/senior-machine-learning-scientist-reasoning-systems-drug-discovery-london-181034",
+   "source": "Arbeitnow",
+   "published": "2026-12-06T09:40:14Z",
+   "score": 36,
+   "priority": "Bassa",
+   "matched": [
+    "machine learning",
+    "senior",
+    "python",
+    "sede: london"
+   ],
+   "salary_ok": "n.d.",
+   "first_seen": "2026-12-06T19:05:31.836411686Z",
+   "new": true
+  },
+  {
    "key": "arbeitnow:data-scientist-london-21820",
    "company": "Faculty",
    "title": "Data Scientist",
@@ -3183,29 +3215,6 @@
    "salary_ok": "n.d.",
    "first_seen": "2026-12-04T19:05:31.756455748Z",
    "new": false
-  },
-  {
-   "key": "arbeitnow:ai-rd-software-engineer-multilinguality-heidelberg-165524",
-   "company": "Alephalpha",
-   "title": "AI R\u0026D Software Engineer – Multilinguality (f/m/d)",
-   "location": "Heidelberg",
-   "remote": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/alephalpha/ai-rd-software-engineer-multilinguality-heidelberg-165524",
-   "source": "Arbeitnow",
-   "published": "2026-12-05T03:43:05Z",
-   "score": 35,
-   "priority": "Bassa",
-   "matched": [
-    "deep learning",
-    "machine learning",
-    "pytorch",
-    "foundation model",
-    "foundation models",
-    "python"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
   },
   {
    "key": "lever:jobgether:7379cd8f-e3c0-4641-9929-be3c3d9681b1",
@@ -3320,8 +3329,8 @@
    "remote": false,
    "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-ANDOVER-AN0--366-Lowell-St--BLDG-AN0/Senior-Manager-Photonic-and-EO-IR-Systems_01889456",
    "source": "Workday",
-   "published": "2026-12-05T00:00:00Z",
-   "published_note": "Posted Yesterday",
+   "published": "2026-12-04T00:00:00Z",
+   "published_note": "Posted 2 Days Ago",
    "sector": "Aerospazio e difesa (Collins, Pratt \u0026 Whitney, Raytheon)",
    "macro_sector": "Aerospazio e difesa",
    "aerospace": "Sì",
@@ -3425,8 +3434,8 @@
    "remote": false,
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Ulm-Area/Senior-Artificial-Intelligence-Machine-Learning-Engineer--d-f-m-_JR10443053-1",
    "source": "Workday",
-   "published": "2026-11-25T00:00:00Z",
-   "published_note": "Posted 11 Days Ago",
+   "published": "2026-11-24T00:00:00Z",
+   "published_note": "Posted 12 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -3475,8 +3484,8 @@
    "remote": false,
    "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Vlizy-Villacoublay/Tech-Lead-IA-F-H_R0344884-1",
    "source": "Workday",
-   "published": "2026-11-19T00:00:00Z",
-   "published_note": "Posted 17 Days Ago",
+   "published": "2026-11-18T00:00:00Z",
+   "published_note": "Posted 18 Days Ago",
    "sector": "Spazio – costruttore di satelliti",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -3544,6 +3553,31 @@
    "new": false
   },
   {
+   "key": "arbeitnow:research-engineer-reinforcement-learning-systems-paris-111601",
+   "company": "Mistral AI",
+   "title": "Research Engineer, Reinforcement Learning Systems",
+   "location": "Paris",
+   "remote": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/research-engineer-reinforcement-learning-systems-paris-111601",
+   "source": "Arbeitnow",
+   "published": "2026-12-06T15:40:17Z",
+   "sector": "Modelli di AI",
+   "macro_sector": "Big tech",
+   "aerospace": "No",
+   "company_rating": 9,
+   "country": "Francia",
+   "score": 31,
+   "priority": "Bassa",
+   "matched": [
+    "pytorch",
+    "python",
+    "sede: paris"
+   ],
+   "salary_ok": "n.d.",
+   "first_seen": "2026-12-06T19:05:31.836411686Z",
+   "new": true
+  },
+  {
    "key": "lever:jobgether:f1090a82-63ad-4ffa-b262-2114672801a3",
    "company": "Jobgether",
    "title": "Senior Fullstack .NET Engineer (AI-Driven Development)",
@@ -3577,8 +3611,8 @@
    "remote": false,
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/Thse-CIFRE---Rduction-de-dimension-non-linaire-et-Machine-Learning-pour-la-simulation-numrique--H-F-_JR10459513-1",
    "source": "Workday",
-   "published": "2026-11-27T00:00:00Z",
-   "published_note": "Posted 9 Days Ago",
+   "published": "2026-11-26T00:00:00Z",
+   "published_note": "Posted 10 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -3593,27 +3627,6 @@
    "salary_ok": "n.d.",
    "first_seen": "2026-11-26T19:06:12.167691204Z",
    "new": false
-  },
-  {
-   "key": "arbeitnow:senior-ai-researcher-llm-post-training-for-hallucination-reduction-heidelberg-240041",
-   "company": "Alephalpha",
-   "title": "Senior AI Researcher: LLM post-training for hallucination reduction (f/m/d)",
-   "location": "Heidelberg",
-   "remote": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/alephalpha/senior-ai-researcher-llm-post-training-for-hallucination-reduction-heidelberg-240041",
-   "source": "Arbeitnow",
-   "published": "2026-12-05T03:43:05Z",
-   "score": 30,
-   "priority": "Bassa",
-   "matched": [
-    "pytorch",
-    "foundation models",
-    "senior",
-    "python"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-05T07:12:10.160060798Z",
-   "new": true
   },
   {
    "key": "arbeitnow:senior-project-manager-utrecht-310043",
@@ -3724,7 +3737,7 @@
    "fetched": 197,
    "kept": 14,
    "verified": true,
-   "millis": 148
+   "millis": 102
   },
   {
    "name": "Planet · Greenhouse",
@@ -3734,7 +3747,7 @@
    "fetched": 111,
    "kept": 5,
    "verified": true,
-   "millis": 178
+   "millis": 117
   },
   {
    "name": "Loft Orbital · Lever",
@@ -3744,7 +3757,7 @@
    "fetched": 81,
    "kept": 3,
    "verified": true,
-   "millis": 304
+   "millis": 196
   },
   {
    "name": "Overstory · Ashby",
@@ -3754,7 +3767,7 @@
    "fetched": 8,
    "kept": 0,
    "verified": true,
-   "millis": 66
+   "millis": 22
   },
   {
    "name": "Scandit · Greenhouse",
@@ -3764,7 +3777,7 @@
    "fetched": 10,
    "kept": 1,
    "verified": true,
-   "millis": 82
+   "millis": 109
   },
   {
    "name": "LiveEO · Personio",
@@ -3774,7 +3787,7 @@
    "fetched": 22,
    "kept": 3,
    "verified": true,
-   "millis": 326
+   "millis": 295
   },
   {
    "name": "Black Shark · Lever",
@@ -3784,7 +3797,7 @@
    "fetched": 2,
    "kept": 0,
    "verified": true,
-   "millis": 418
+   "millis": 675
   },
   {
    "name": "osapiens · Pinpoint",
@@ -3794,7 +3807,7 @@
    "fetched": 65,
    "kept": 0,
    "verified": true,
-   "millis": 1137
+   "millis": 1487
   },
   {
    "name": "Airbus · Workday",
@@ -3804,7 +3817,7 @@
    "fetched": 130,
    "kept": 6,
    "verified": false,
-   "millis": 10515
+   "millis": 11139
   },
   {
    "name": "Thales · Workday",
@@ -3814,7 +3827,7 @@
    "fetched": 149,
    "kept": 5,
    "verified": false,
-   "millis": 10996
+   "millis": 12139
   },
   {
    "name": "Jobgether · Lever",
@@ -3824,7 +3837,7 @@
    "fetched": 4075,
    "kept": 34,
    "verified": true,
-   "millis": 2974
+   "millis": 2133
   },
   {
    "name": "ESA · Successfactors",
@@ -3834,17 +3847,17 @@
    "fetched": 28,
    "kept": 4,
    "verified": true,
-   "millis": 3812
+   "millis": 5117
   },
   {
    "name": "Open Cosmos · Teamtailor",
    "type": "teamtailor",
    "ok": true,
    "skipped": false,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 50,
+   "kept": 2,
    "verified": true,
-   "millis": 154
+   "millis": 385
   },
   {
    "name": "Development Seed · Greenhouse",
@@ -3854,7 +3867,7 @@
    "fetched": 1,
    "kept": 0,
    "verified": true,
-   "millis": 26
+   "millis": 36
   },
   {
    "name": "Hydrosat · Recruitee",
@@ -3864,7 +3877,7 @@
    "fetched": 12,
    "kept": 1,
    "verified": true,
-   "millis": 218
+   "millis": 327
   },
   {
    "name": "Safran.AI · Lever",
@@ -3874,7 +3887,7 @@
    "fetched": 16,
    "kept": 4,
    "verified": true,
-   "millis": 529
+   "millis": 45
   },
   {
    "name": "Helsing · Greenhouse",
@@ -3884,7 +3897,7 @@
    "fetched": 173,
    "kept": 1,
    "verified": true,
-   "millis": 328
+   "millis": 362
   },
   {
    "name": "Wayve · Ashby",
@@ -3894,7 +3907,7 @@
    "fetched": 146,
    "kept": 19,
    "verified": true,
-   "millis": 135
+   "millis": 193
   },
   {
    "name": "Spire Global · Greenhouse",
@@ -3904,7 +3917,7 @@
    "fetched": 21,
    "kept": 0,
    "verified": true,
-   "millis": 55
+   "millis": 63
   },
   {
    "name": "Kuva Space · Teamtailor",
@@ -3914,7 +3927,7 @@
    "fetched": 2,
    "kept": 0,
    "verified": true,
-   "millis": 206
+   "millis": 265
   },
   {
    "name": "OroraTech · Personio",
@@ -3924,7 +3937,7 @@
    "fetched": 1,
    "kept": 0,
    "verified": true,
-   "millis": 183
+   "millis": 825
   },
   {
    "name": "Leaf Space · Teamtailor",
@@ -3934,17 +3947,17 @@
    "fetched": 10,
    "kept": 1,
    "verified": true,
-   "millis": 1254
+   "millis": 684
   },
   {
    "name": "Leonardo DRS · Successfactors",
    "type": "successfactors",
    "ok": true,
    "skipped": false,
-   "fetched": 76,
+   "fetched": 80,
    "kept": 0,
    "verified": true,
-   "millis": 995
+   "millis": 2670
   },
   {
    "name": "Rolls-Royce · Workday",
@@ -3954,7 +3967,7 @@
    "fetched": 105,
    "kept": 0,
    "verified": true,
-   "millis": 10494
+   "millis": 11009
   },
   {
    "name": "Kongsberg · Teamtailor",
@@ -3964,7 +3977,7 @@
    "fetched": 9,
    "kept": 0,
    "verified": true,
-   "millis": 456
+   "millis": 646
   },
   {
    "name": "QinetiQ · Successfactors",
@@ -3974,7 +3987,7 @@
    "fetched": 67,
    "kept": 2,
    "verified": true,
-   "millis": 4778
+   "millis": 7434
   },
   {
    "name": "SES · Successfactors",
@@ -3984,7 +3997,7 @@
    "fetched": 64,
    "kept": 0,
    "verified": true,
-   "millis": 4730
+   "millis": 6413
   },
   {
    "name": "Eutelsat OneWeb · Successfactors",
@@ -3994,7 +4007,7 @@
    "fetched": 49,
    "kept": 1,
    "verified": true,
-   "millis": 1832
+   "millis": 3249
   },
   {
    "name": "Isar Aerospace · Greenhouse",
@@ -4004,7 +4017,7 @@
    "fetched": 141,
    "kept": 0,
    "verified": true,
-   "millis": 158
+   "millis": 119
   },
   {
    "name": "The Exploration Company · Ashby",
@@ -4014,7 +4027,7 @@
    "fetched": 131,
    "kept": 0,
    "verified": true,
-   "millis": 65
+   "millis": 63
   },
   {
    "name": "ClearSpace · Bamboohr",
@@ -4024,7 +4037,7 @@
    "fetched": 34,
    "kept": 1,
    "verified": true,
-   "millis": 265
+   "millis": 940
   },
   {
    "name": "Redwire Space Europe · Greenhouse",
@@ -4034,7 +4047,7 @@
    "fetched": 11,
    "kept": 0,
    "verified": true,
-   "millis": 37
+   "millis": 44
   },
   {
    "name": "Exolaunch · Personio",
@@ -4044,7 +4057,7 @@
    "fetched": 10,
    "kept": 0,
    "verified": true,
-   "millis": 176
+   "millis": 207
   },
   {
    "name": "Astroscale · Bamboohr",
@@ -4054,7 +4067,7 @@
    "fetched": 53,
    "kept": 2,
    "verified": true,
-   "millis": 300
+   "millis": 992
   },
   {
    "name": "Satellogic · Bamboohr",
@@ -4064,7 +4077,7 @@
    "fetched": 11,
    "kept": 0,
    "verified": true,
-   "millis": 242
+   "millis": 876
   },
   {
    "name": "GE Aerospace · Workday",
@@ -4074,27 +4087,27 @@
    "fetched": 81,
    "kept": 0,
    "verified": true,
-   "millis": 2443
+   "millis": 1741
   },
   {
    "name": "Boeing · Workday",
    "type": "workday",
    "ok": true,
    "skipped": false,
-   "fetched": 181,
+   "fetched": 180,
    "kept": 1,
    "verified": true,
-   "millis": 16353
+   "millis": 16848
   },
   {
    "name": "Northrop Grumman · Workday",
    "type": "workday",
    "ok": true,
    "skipped": false,
-   "fetched": 163,
+   "fetched": 162,
    "kept": 1,
    "verified": true,
-   "millis": 4249
+   "millis": 5481
   },
   {
    "name": "RTX · Workday",
@@ -4104,17 +4117,17 @@
    "fetched": 203,
    "kept": 2,
    "verified": true,
-   "millis": 4327
+   "millis": 3372
   },
   {
    "name": "L3Harris · Successfactors",
    "type": "successfactors",
    "ok": true,
    "skipped": false,
-   "fetched": 97,
+   "fetched": 95,
    "kept": 0,
    "verified": true,
-   "millis": 1073
+   "millis": 3574
   },
   {
    "name": "Blue Origin · Workday",
@@ -4124,17 +4137,17 @@
    "fetched": 114,
    "kept": 0,
    "verified": true,
-   "millis": 5180
+   "millis": 4525
   },
   {
    "name": "SpaceX · Greenhouse",
    "type": "greenhouse",
    "ok": true,
    "skipped": false,
-   "fetched": 3363,
+   "fetched": 3362,
    "kept": 0,
    "verified": true,
-   "millis": 2350
+   "millis": 1650
   },
   {
    "name": "Rocket Lab · Greenhouse",
@@ -4144,7 +4157,7 @@
    "fetched": 544,
    "kept": 0,
    "verified": true,
-   "millis": 633
+   "millis": 449
   },
   {
    "name": "Capella Space · Greenhouse",
@@ -4154,7 +4167,7 @@
    "fetched": 8,
    "kept": 0,
    "verified": true,
-   "millis": 32
+   "millis": 46
   },
   {
    "name": "BlackSky · Greenhouse",
@@ -4164,7 +4177,7 @@
    "fetched": 34,
    "kept": 0,
    "verified": true,
-   "millis": 55
+   "millis": 98
   },
   {
    "name": "Embraer · Breezy",
@@ -4174,7 +4187,7 @@
    "fetched": 56,
    "kept": 0,
    "verified": true,
-   "millis": 147
+   "millis": 304
   },
   {
    "name": "Adzuna: machine learning @ Roma it",
@@ -4589,19 +4602,19 @@
    "ok": true,
    "skipped": false,
    "fetched": 900,
-   "kept": 25,
+   "kept": 23,
    "verified": true,
-   "millis": 909
+   "millis": 764
   },
   {
    "name": "Remotive: machine learning @",
    "type": "remotive",
    "ok": true,
    "skipped": false,
-   "fetched": 15,
+   "fetched": 14,
    "kept": 0,
    "verified": true,
-   "millis": 90
+   "millis": 106
   }
  ]
 }
