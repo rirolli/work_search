@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:12:23.37560971Z",
+ "generated": "2026-12-20T19:04:57.135346652Z",
  "jobs": [
   {
    "key": "personio:liveeo-gmbh:2934735",
@@ -761,31 +761,6 @@
    "new": false
   },
   {
-   "key": "arbeitnow:senior-machine-learning-scientist-viator-london-171740",
-   "company": "tripadvisor",
-   "title": "Senior Machine Learning Scientist (Viator)",
-   "location": "London",
-   "remote": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/tripadvisor/senior-machine-learning-scientist-viator-london-171740",
-   "source": "Arbeitnow",
-   "published": "2026-12-19T06:55:21Z",
-   "score": 63,
-   "priority": "Media",
-   "matched": [
-    "deep learning",
-    "machine learning",
-    "pytorch",
-    "technical lead",
-    "lead",
-    "senior",
-    "python",
-    "sede: london"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-19T19:04:35.563822386Z",
-   "new": true
-  },
-  {
    "key": "lever:jobgether:2c504ecb-89fb-4f5e-88e6-bc1064de176b",
    "company": "Jobgether",
    "title": "Engineering Manager, Enterprise Delivery",
@@ -1378,8 +1353,8 @@
    "remote": false,
    "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Elancourt/Ingnieur-Computer-Vision-et-Deep-Learning_R0350795-1",
    "source": "Workday",
-   "published": "2026-12-09T00:00:00Z",
-   "published_note": "Posted 11 Days Ago",
+   "published": "2026-12-08T00:00:00Z",
+   "published_note": "Posted 12 Days Ago",
    "sector": "Spazio – costruttore di satelliti",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -1543,8 +1518,8 @@
    "remote": false,
    "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/Project-Manager-H-F_R0335745",
    "source": "Workday",
-   "published": "2026-12-03T00:00:00Z",
-   "published_note": "Posted 17 Days Ago",
+   "published": "2026-12-02T00:00:00Z",
+   "published_note": "Posted 18 Days Ago",
    "sector": "Spazio – costruttore di satelliti",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -1740,8 +1715,8 @@
    "remote": false,
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse---Palays/On-Board-Computer-Modelling---Simulation-Lead-Engineer--f-m-_JR10455031",
    "source": "Workday",
-   "published": "2026-12-17T00:00:00Z",
-   "published_note": "Posted 3 Days Ago",
+   "published": "2026-12-16T00:00:00Z",
+   "published_note": "Posted 4 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -2030,7 +2005,7 @@
    ],
    "salary_ok": "n.d.",
    "first_seen": "2026-12-19T19:04:35.563822386Z",
-   "new": true
+   "new": false
   },
   {
    "key": "workday:ag:/job/Toulouse---Marius-Terc-18/Airbus-UpNext---Sensor-Calibration---Computer-Vision-Engineer_JR10467300",
@@ -2040,8 +2015,8 @@
    "remote": false,
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse---Marius-Terc-18/Airbus-UpNext---Sensor-Calibration---Computer-Vision-Engineer_JR10467300",
    "source": "Workday",
-   "published": "2026-12-18T00:00:00Z",
-   "published_note": "Posted 2 Days Ago",
+   "published": "2026-12-17T00:00:00Z",
+   "published_note": "Posted 3 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -2376,6 +2351,50 @@
    "new": false
   },
   {
+   "key": "arbeitnow:co-founder-cto-ai-ml-startup-berlin-189973",
+   "company": "Founders Factory",
+   "title": "Co-Founder \u0026 CTO | AI \u0026 ML Startup",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/founders-factory/co-founder-cto-ai-ml-startup-berlin-189973",
+   "source": "Arbeitnow",
+   "published": "2026-12-20T09:40:14Z",
+   "score": 41,
+   "priority": "Bassa",
+   "matched": [
+    "computer vision",
+    "machine learning",
+    "tech lead",
+    "head",
+    "lead",
+    "sede: berlin"
+   ],
+   "salary_ok": "n.d.",
+   "first_seen": "2026-12-20T19:04:57.135346652Z",
+   "new": true
+  },
+  {
+   "key": "arbeitnow:engineering-manager-product-engineering-london-54232",
+   "company": "Legora",
+   "title": "Engineering Manager - Product Engineering",
+   "location": "London",
+   "remote": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/legora/engineering-manager-product-engineering-london-54232",
+   "source": "Arbeitnow",
+   "published": "2026-12-20T06:40:14Z",
+   "score": 41,
+   "priority": "Bassa",
+   "matched": [
+    "engineering manager",
+    "team lead",
+    "lead",
+    "sede: london"
+   ],
+   "salary_ok": "n.d.",
+   "first_seen": "2026-12-20T19:04:57.135346652Z",
+   "new": true
+  },
+  {
    "key": "arbeitnow:engineering-manager-paris-461741",
    "company": "Parallel",
    "title": "Engineering Manager",
@@ -2444,30 +2463,7 @@
    ],
    "salary_ok": "n.d.",
    "first_seen": "2026-12-19T19:04:35.563822386Z",
-   "new": true
-  },
-  {
-   "key": "arbeitnow:ml-engineer-london-131855",
-   "company": "Epicgames",
-   "title": "ML Engineer",
-   "location": "London",
-   "remote": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/ml-engineer-london-131855",
-   "source": "Arbeitnow",
-   "published": "2026-12-19T09:55:13Z",
-   "score": 39,
-   "priority": "Bassa",
-   "matched": [
-    "computer vision",
-    "deep learning",
-    "machine learning",
-    "pytorch",
-    "python",
-    "sede: london"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-19T19:04:35.563822386Z",
-   "new": true
+   "new": false
   },
   {
    "key": "arbeitnow:applied-scientist-chip-design-semiconductor-paris-205790",
@@ -2577,8 +2573,8 @@
    "remote": false,
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Onboard-Safety-Critical-Software-Engineer_JR10465132-1",
    "source": "Workday",
-   "published": "2026-12-16T00:00:00Z",
-   "published_note": "Posted 4 Days Ago",
+   "published": "2026-12-15T00:00:00Z",
+   "published_note": "Posted 5 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -2883,30 +2879,6 @@
    "new": false
   },
   {
-   "key": "workday:rollsroyce:/job/Derby/Research-Engineer---Physical-AI-and-Computer-Vision_JR6163731-1",
-   "company": "Rolls-Royce",
-   "title": "Research Engineer - Physical AI and Computer Vision",
-   "location": "Derby",
-   "remote": false,
-   "url": "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Derby/Research-Engineer---Physical-AI-and-Computer-Vision_JR6163731-1",
-   "source": "Workday",
-   "published": "2026-12-16T00:00:00Z",
-   "published_note": "Posted 4 Days Ago",
-   "sector": "Motori aeronautici",
-   "macro_sector": "Aerospazio",
-   "aerospace": "Sì",
-   "company_rating": 8,
-   "country": "UK / Germania",
-   "score": 37,
-   "priority": "Bassa",
-   "matched": [
-    "computer vision"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-15T19:07:04.440607051Z",
-   "new": false
-  },
-  {
    "key": "lever:jobgether:3347d2f7-b418-4cfe-a6a3-3cb9fd44d8c9",
    "company": "Jobgether",
    "title": "Senior IT Project Manager – Technology Integration",
@@ -2961,6 +2933,30 @@
    "new": false
   },
   {
+   "key": "workday:rollsroyce:/job/Derby/Research-Engineer---Physical-AI-and-Computer-Vision_JR6163731-1",
+   "company": "Rolls-Royce",
+   "title": "Research Engineer - Physical AI and Computer Vision",
+   "location": "Derby",
+   "remote": false,
+   "url": "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Derby/Research-Engineer---Physical-AI-and-Computer-Vision_JR6163731-1",
+   "source": "Workday",
+   "published": "2026-12-15T00:00:00Z",
+   "published_note": "Posted 5 Days Ago",
+   "sector": "Motori aeronautici",
+   "macro_sector": "Aerospazio",
+   "aerospace": "Sì",
+   "company_rating": 8,
+   "country": "UK / Germania",
+   "score": 37,
+   "priority": "Bassa",
+   "matched": [
+    "computer vision"
+   ],
+   "salary_ok": "n.d.",
+   "first_seen": "2026-12-15T19:07:04.440607051Z",
+   "new": false
+  },
+  {
    "key": "workday:ag:/job/Portsmouth/Systems-Engineer_JR10433681",
    "company": "Airbus",
    "title": "SAR Systems Engineer",
@@ -2968,8 +2964,8 @@
    "remote": false,
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Portsmouth/Systems-Engineer_JR10433681",
    "source": "Workday",
-   "published": "2026-12-09T00:00:00Z",
-   "published_note": "Posted 11 Days Ago",
+   "published": "2026-12-08T00:00:00Z",
+   "published_note": "Posted 12 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -3140,7 +3136,7 @@
    ],
    "salary_ok": "n.d.",
    "first_seen": "2026-12-19T19:04:35.563822386Z",
-   "new": true
+   "new": false
   },
   {
    "key": "lever:jobgether:2716e776-ece3-4d05-a8d7-92a44c99763c",
@@ -3196,52 +3192,6 @@
    "new": false
   },
   {
-   "key": "arbeitnow:ml-engineer-memory-london-150512",
-   "company": "Epicgames",
-   "title": "ML Engineer, Memory",
-   "location": "London",
-   "remote": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/ml-engineer-memory-london-150512",
-   "source": "Arbeitnow",
-   "published": "2026-12-19T09:55:13Z",
-   "score": 34,
-   "priority": "Bassa",
-   "matched": [
-    "machine learning",
-    "pytorch",
-    "foundation models",
-    "python",
-    "sede: london"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-19T19:04:35.563822386Z",
-   "new": true
-  },
-  {
-   "key": "workday:ag:/job/Mobile-Area-AL/Airbus-On-Board---Structures-Assembler---Electrical-Installer_JR10466115",
-   "company": "Airbus",
-   "title": "Airbus On Board - Structures Assembler / Electrical Installer",
-   "location": "Mobile Area, AL",
-   "remote": false,
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mobile-Area-AL/Airbus-On-Board---Structures-Assembler---Electrical-Installer_JR10466115",
-   "source": "Workday",
-   "published": "2026-12-16T00:00:00Z",
-   "published_note": "Posted 4 Days Ago",
-   "sector": "Aerospazio e difesa",
-   "macro_sector": "Aerospazio",
-   "aerospace": "Sì",
-   "company_rating": 9,
-   "country": "Francia / Germania / Spagna",
-   "score": 34,
-   "priority": "Bassa",
-   "matched": [
-    "on board"
-   ],
-   "salary_ok": "n.d.",
-   "first_seen": "2026-12-16T07:12:54.650115539Z",
-   "new": false
-  },
-  {
    "key": "lever:jobgether:1615ffa0-5af3-4e46-9816-c3a6b5542387",
    "company": "Jobgether",
    "title": "Senior AI Engineer - Resource Navigation \u0026 Agent Systems",
@@ -3266,6 +3216,30 @@
    ],
    "salary_ok": "n.d.",
    "first_seen": "2026-12-15T19:07:04.440607051Z",
+   "new": false
+  },
+  {
+   "key": "workday:ag:/job/Mobile-Area-AL/Airbus-On-Board---Structures-Assembler---Electrical-Installer_JR10466115",
+   "company": "Airbus",
+   "title": "Airbus On Board - Structures Assembler / Electrical Installer",
+   "location": "Mobile Area, AL",
+   "remote": false,
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mobile-Area-AL/Airbus-On-Board---Structures-Assembler---Electrical-Installer_JR10466115",
+   "source": "Workday",
+   "published": "2026-12-15T00:00:00Z",
+   "published_note": "Posted 5 Days Ago",
+   "sector": "Aerospazio e difesa",
+   "macro_sector": "Aerospazio",
+   "aerospace": "Sì",
+   "company_rating": 9,
+   "country": "Francia / Germania / Spagna",
+   "score": 34,
+   "priority": "Bassa",
+   "matched": [
+    "on board"
+   ],
+   "salary_ok": "n.d.",
+   "first_seen": "2026-12-16T07:12:54.650115539Z",
    "new": false
   },
   {
@@ -3378,8 +3352,8 @@
    "remote": false,
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Software-Engineer--Machine-Learning--ML----Associate--Experienced--or-Senior-_JR2026529341-1",
    "source": "Workday",
-   "published": "2026-12-12T00:00:00Z",
-   "published_note": "Posted 8 Days Ago",
+   "published": "2026-12-11T00:00:00Z",
+   "published_note": "Posted 9 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -3403,8 +3377,8 @@
    "remote": false,
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---Richmond-Canada/AI-Technical-Lead_JR2026529768-1",
    "source": "Workday",
-   "published": "2026-12-05T00:00:00Z",
-   "published_note": "Posted 15 Days Ago",
+   "published": "2026-12-04T00:00:00Z",
+   "published_note": "Posted 16 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio",
    "aerospace": "Sì",
@@ -3418,7 +3392,7 @@
    ],
    "salary_ok": "n.d.",
    "first_seen": "2026-12-19T19:04:35.563822386Z",
-   "new": true
+   "new": false
   },
   {
    "key": "workday:ngc:/job/United-States-California-San-Diego/Principal-Data-Scientist---Machine-Learning_R10258252-1",
@@ -3428,8 +3402,8 @@
    "remote": false,
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/Principal-Data-Scientist---Machine-Learning_R10258252-1",
    "source": "Workday",
-   "published": "2026-12-03T00:00:00Z",
-   "published_note": "Posted 17 Days Ago",
+   "published": "2026-12-02T00:00:00Z",
+   "published_note": "Posted 18 Days Ago",
    "sector": "Aerospazio e difesa",
    "macro_sector": "Aerospazio e difesa",
    "aerospace": "Sì",
@@ -3685,7 +3659,7 @@
    "fetched": 194,
    "kept": 13,
    "verified": true,
-   "millis": 103
+   "millis": 187
   },
   {
    "name": "Planet · Greenhouse",
@@ -3695,7 +3669,7 @@
    "fetched": 128,
    "kept": 5,
    "verified": true,
-   "millis": 168
+   "millis": 1844
   },
   {
    "name": "Loft Orbital · Lever",
@@ -3705,7 +3679,7 @@
    "fetched": 74,
    "kept": 2,
    "verified": true,
-   "millis": 424
+   "millis": 608
   },
   {
    "name": "Overstory · Ashby",
@@ -3715,7 +3689,7 @@
    "fetched": 10,
    "kept": 0,
    "verified": true,
-   "millis": 39
+   "millis": 90
   },
   {
    "name": "Scandit · Greenhouse",
@@ -3725,7 +3699,7 @@
    "fetched": 12,
    "kept": 1,
    "verified": true,
-   "millis": 49
+   "millis": 1091
   },
   {
    "name": "LiveEO · Personio",
@@ -3735,7 +3709,7 @@
    "fetched": 22,
    "kept": 4,
    "verified": true,
-   "millis": 148
+   "millis": 1010
   },
   {
    "name": "Black Shark · Lever",
@@ -3745,7 +3719,7 @@
    "fetched": 3,
    "kept": 0,
    "verified": true,
-   "millis": 447
+   "millis": 463
   },
   {
    "name": "osapiens · Pinpoint",
@@ -3755,27 +3729,27 @@
    "fetched": 95,
    "kept": 0,
    "verified": true,
-   "millis": 1205
+   "millis": 1243
   },
   {
    "name": "Airbus · Workday",
    "type": "workday",
    "ok": true,
    "skipped": false,
-   "fetched": 136,
+   "fetched": 137,
    "kept": 7,
    "verified": false,
-   "millis": 11449
+   "millis": 10464
   },
   {
    "name": "Thales · Workday",
    "type": "workday",
    "ok": true,
    "skipped": false,
-   "fetched": 144,
+   "fetched": 145,
    "kept": 5,
    "verified": false,
-   "millis": 15921
+   "millis": 10134
   },
   {
    "name": "Jobgether · Lever",
@@ -3785,7 +3759,7 @@
    "fetched": 3583,
    "kept": 36,
    "verified": true,
-   "millis": 1689
+   "millis": 2930
   },
   {
    "name": "ESA · Successfactors",
@@ -3795,7 +3769,7 @@
    "fetched": 34,
    "kept": 4,
    "verified": true,
-   "millis": 4297
+   "millis": 3674
   },
   {
    "name": "Open Cosmos · Teamtailor",
@@ -3806,7 +3780,7 @@
    "kept": 0,
    "error": "HTTP 404: \u003c!DOCTYPE html\u003e\n\n\u003chtml\n  lang=\"en-GB\"\n  dir=\"ltr\"\n  class=\"h-screen\"\n\u003e\n  \u003chead\u003e\n\n    \u003cscript src=\"https://assets-aws.teamtailor-cdn.com/assets/cookies-a320ee24.…",
    "verified": true,
-   "millis": 272
+   "millis": 625
   },
   {
    "name": "Development Seed · Greenhouse",
@@ -3816,7 +3790,7 @@
    "fetched": 1,
    "kept": 0,
    "verified": true,
-   "millis": 141
+   "millis": 27
   },
   {
    "name": "Hydrosat · Recruitee",
@@ -3826,7 +3800,7 @@
    "fetched": 10,
    "kept": 1,
    "verified": true,
-   "millis": 614
+   "millis": 238
   },
   {
    "name": "Safran.AI · Lever",
@@ -3836,7 +3810,7 @@
    "fetched": 20,
    "kept": 5,
    "verified": true,
-   "millis": 430
+   "millis": 1821
   },
   {
    "name": "Helsing · Greenhouse",
@@ -3846,7 +3820,7 @@
    "fetched": 153,
    "kept": 1,
    "verified": true,
-   "millis": 158
+   "millis": 197
   },
   {
    "name": "Wayve · Ashby",
@@ -3856,7 +3830,7 @@
    "fetched": 138,
    "kept": 21,
    "verified": true,
-   "millis": 106
+   "millis": 82
   },
   {
    "name": "Spire Global · Greenhouse",
@@ -3866,7 +3840,7 @@
    "fetched": 18,
    "kept": 0,
    "verified": true,
-   "millis": 69
+   "millis": 54
   },
   {
    "name": "Kuva Space · Teamtailor",
@@ -3876,7 +3850,7 @@
    "fetched": 1,
    "kept": 0,
    "verified": true,
-   "millis": 246
+   "millis": 195
   },
   {
    "name": "OroraTech · Personio",
@@ -3886,7 +3860,7 @@
    "fetched": 0,
    "kept": 0,
    "verified": true,
-   "millis": 95
+   "millis": 227
   },
   {
    "name": "Leaf Space · Teamtailor",
@@ -3896,17 +3870,17 @@
    "fetched": 10,
    "kept": 1,
    "verified": true,
-   "millis": 512
+   "millis": 436
   },
   {
    "name": "Leonardo DRS · Successfactors",
    "type": "successfactors",
    "ok": true,
    "skipped": false,
-   "fetched": 89,
+   "fetched": 90,
    "kept": 0,
    "verified": true,
-   "millis": 1315
+   "millis": 895
   },
   {
    "name": "Rolls-Royce · Workday",
@@ -3916,7 +3890,7 @@
    "fetched": 111,
    "kept": 1,
    "verified": true,
-   "millis": 10342
+   "millis": 10181
   },
   {
    "name": "Kongsberg · Teamtailor",
@@ -3926,7 +3900,7 @@
    "fetched": 9,
    "kept": 0,
    "verified": true,
-   "millis": 492
+   "millis": 467
   },
   {
    "name": "QinetiQ · Successfactors",
@@ -3936,7 +3910,7 @@
    "fetched": 67,
    "kept": 1,
    "verified": true,
-   "millis": 5934
+   "millis": 5017
   },
   {
    "name": "SES · Successfactors",
@@ -3946,7 +3920,7 @@
    "fetched": 63,
    "kept": 0,
    "verified": true,
-   "millis": 4990
+   "millis": 4089
   },
   {
    "name": "Eutelsat OneWeb · Successfactors",
@@ -3956,17 +3930,17 @@
    "fetched": 48,
    "kept": 1,
    "verified": true,
-   "millis": 2091
+   "millis": 1988
   },
   {
    "name": "Isar Aerospace · Greenhouse",
    "type": "greenhouse",
    "ok": true,
    "skipped": false,
-   "fetched": 156,
+   "fetched": 157,
    "kept": 1,
    "verified": true,
-   "millis": 149
+   "millis": 178
   },
   {
    "name": "The Exploration Company · Ashby",
@@ -3976,7 +3950,7 @@
    "fetched": 122,
    "kept": 0,
    "verified": true,
-   "millis": 233
+   "millis": 56
   },
   {
    "name": "ClearSpace · Bamboohr",
@@ -3986,7 +3960,7 @@
    "fetched": 38,
    "kept": 1,
    "verified": true,
-   "millis": 675
+   "millis": 269
   },
   {
    "name": "Redwire Space Europe · Greenhouse",
@@ -3996,7 +3970,7 @@
    "fetched": 15,
    "kept": 0,
    "verified": true,
-   "millis": 53
+   "millis": 40
   },
   {
    "name": "Exolaunch · Personio",
@@ -4006,7 +3980,7 @@
    "fetched": 8,
    "kept": 0,
    "verified": true,
-   "millis": 116
+   "millis": 915
   },
   {
    "name": "Astroscale · Bamboohr",
@@ -4016,7 +3990,7 @@
    "fetched": 60,
    "kept": 1,
    "verified": true,
-   "millis": 730
+   "millis": 688
   },
   {
    "name": "Satellogic · Bamboohr",
@@ -4026,17 +4000,17 @@
    "fetched": 11,
    "kept": 0,
    "verified": true,
-   "millis": 594
+   "millis": 562
   },
   {
    "name": "GE Aerospace · Workday",
    "type": "workday",
    "ok": true,
    "skipped": false,
-   "fetched": 82,
+   "fetched": 81,
    "kept": 0,
    "verified": true,
-   "millis": 2081
+   "millis": 2794
   },
   {
    "name": "Boeing · Workday",
@@ -4046,7 +4020,7 @@
    "fetched": 177,
    "kept": 2,
    "verified": true,
-   "millis": 8995
+   "millis": 8687
   },
   {
    "name": "Northrop Grumman · Workday",
@@ -4056,7 +4030,7 @@
    "fetched": 159,
    "kept": 1,
    "verified": true,
-   "millis": 4538
+   "millis": 4472
   },
   {
    "name": "RTX · Workday",
@@ -4066,17 +4040,17 @@
    "fetched": 196,
    "kept": 1,
    "verified": true,
-   "millis": 3666
+   "millis": 4069
   },
   {
    "name": "L3Harris · Successfactors",
    "type": "successfactors",
    "ok": true,
    "skipped": false,
-   "fetched": 95,
+   "fetched": 102,
    "kept": 0,
    "verified": true,
-   "millis": 1764
+   "millis": 1425
   },
   {
    "name": "Blue Origin · Workday",
@@ -4086,7 +4060,7 @@
    "fetched": 117,
    "kept": 0,
    "verified": true,
-   "millis": 5556
+   "millis": 5139
   },
   {
    "name": "SpaceX · Greenhouse",
@@ -4096,7 +4070,7 @@
    "fetched": 3584,
    "kept": 0,
    "verified": true,
-   "millis": 1851
+   "millis": 2618
   },
   {
    "name": "Rocket Lab · Greenhouse",
@@ -4106,7 +4080,7 @@
    "fetched": 560,
    "kept": 0,
    "verified": true,
-   "millis": 586
+   "millis": 714
   },
   {
    "name": "Capella Space · Greenhouse",
@@ -4116,7 +4090,7 @@
    "fetched": 14,
    "kept": 0,
    "verified": true,
-   "millis": 58
+   "millis": 1712
   },
   {
    "name": "BlackSky · Greenhouse",
@@ -4126,7 +4100,7 @@
    "fetched": 33,
    "kept": 0,
    "verified": true,
-   "millis": 75
+   "millis": 1630
   },
   {
    "name": "Embraer · Breezy",
@@ -4136,7 +4110,7 @@
    "fetched": 49,
    "kept": 0,
    "verified": true,
-   "millis": 251
+   "millis": 74
   },
   {
    "name": "Adzuna: machine learning @ Roma it",
@@ -4551,19 +4525,19 @@
    "ok": true,
    "skipped": false,
    "fetched": 900,
-   "kept": 17,
+   "kept": 16,
    "verified": true,
-   "millis": 481
+   "millis": 741
   },
   {
    "name": "Remotive: machine learning @",
    "type": "remotive",
    "ok": true,
    "skipped": false,
-   "fetched": 13,
+   "fetched": 14,
    "kept": 0,
    "verified": true,
-   "millis": 98
+   "millis": 100
   }
  ]
 }
